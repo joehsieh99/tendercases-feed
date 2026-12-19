@@ -1,0 +1,33 @@
+{
+ "mode": "daily",
+ "window": {
+  "from": "2026-12-01",
+  "to": "2026-12-07"
+ },
+ "started": "2026-12-07T19:52:23.454403+08:00",
+ "finished": "2026-12-07T19:54:21.725548+08:00",
+ "health": {
+  "status": "ok",
+  "consecutive_degraded": 0,
+  "latest_data_time": "2026-12-07T00:00:00+08:00",
+  "issues": [],
+  "day_counts": {
+   "2026-12-01": 2886,
+   "2026-12-02": 4323,
+   "2026-12-03": 3618,
+   "2026-12-04": 3889,
+   "2026-12-05": 0,
+   "2026-12-06": 0,
+   "2026-12-07": 2707
+  }
+ },
+ "stats": {
+  "fetched_notices": 17423,
+  "new_candidates": 38,
+  "new_notices": 85,
+  "details_fetched": 79,
+  "detail_errors": 0,
+  "events": 44,
+  "api_calls": 104
+ }
+}

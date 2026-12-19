@@ -1,0 +1,3406 @@
+{
+ "schema": 1,
+ "generated_at": "2026-12-19T16:16:50.697931+08:00",
+ "mode": "daily",
+ "window": {
+  "from": "2026-12-13",
+  "to": "2026-12-19"
+ },
+ "started": "2026-12-19T16:16:39.985085+08:00",
+ "finished": "2026-12-19T16:16:50.696191+08:00",
+ "health": {
+  "status": "ok",
+  "consecutive_degraded": 0,
+  "latest_data_time": "2026-12-18T00:00:00+08:00",
+  "issues": [],
+  "day_counts": {
+   "2026-12-13": 0,
+   "2026-12-14": 4020,
+   "2026-12-15": 2763,
+   "2026-12-16": 4117,
+   "2026-12-17": 3472,
+   "2026-12-18": 3795,
+   "2026-12-19": 0
+  }
+ },
+ "stats": {
+  "fetched_notices": 18167,
+  "new_candidates": 0,
+  "new_notices": 0,
+  "details_fetched": 0,
+  "detail_errors": 0,
+  "events": 0,
+  "api_calls": 8
+ },
+ "changes": [
+  {
+   "event_id": 1418,
+   "at": "2026-12-16T21:38:26.880946+08:00",
+   "change_type": "awarded",
+   "key": "3.95.8.6|115120201",
+   "job_number": "115120201",
+   "title": "115年度臺南市非學校型態實驗教育申請暨審議作業系統功能擴充資訊服務",
+   "unit_name": "臺南市官田區隆田國民小學",
+   "detail": {
+    "amount": 776000,
+    "vendor": "辛太科技有限公司"
+   }
+  },
+  {
+   "event_id": 1419,
+   "at": "2026-12-17T03:01:03.924953+08:00",
+   "change_type": "new",
+   "key": "3.10.90.41|CUTE115T15",
+   "job_number": "CUTE115T15",
+   "title": "無線網路暨AI場域安全監控系統建置",
+   "unit_name": "中國科技大學",
+   "detail": {}
+  },
+  {
+   "event_id": 1420,
+   "at": "2026-12-17T03:01:04.570498+08:00",
+   "change_type": "new",
+   "key": "A.21.2|116TFDA-FS-102",
+   "job_number": "116TFDA-FS-102",
+   "title": "116年度「食品法規彙編查詢系統、食品諮議會線上審查平台」維運案",
+   "unit_name": "衛生福利部食品藥物管理署",
+   "detail": {}
+  },
+  {
+   "event_id": 1421,
+   "at": "2026-12-17T03:01:05.214715+08:00",
+   "change_type": "new",
+   "key": "A.21.2|116TFDA-FS-307",
+   "job_number": "116TFDA-FS-307",
+   "title": "116年度「食品查驗登記管理系統維運及擴充」委託辦理計畫",
+   "unit_name": "衛生福利部食品藥物管理署",
+   "detail": {}
+  },
+  {
+   "event_id": 1422,
+   "at": "2026-12-17T03:01:10.162298+08:00",
+   "change_type": "new",
+   "key": "3.9.6|11527",
+   "job_number": "11527",
+   "title": "「116年度臺灣藝術教育網暨全球資訊網系統維護」採購案",
+   "unit_name": "國立臺灣藝術教育館",
+   "detail": {}
+  },
+  {
+   "event_id": 1423,
+   "at": "2026-12-17T03:01:10.816855+08:00",
+   "change_type": "new",
+   "key": "3.76.42.3.6|115-12-11",
+   "job_number": "115-12-11",
+   "title": "116年度宜蘭縣污染源管理地理資訊系統維護計畫",
+   "unit_name": "宜蘭縣政府環境保護局",
+   "detail": {}
+  },
+  {
+   "event_id": 1424,
+   "at": "2026-12-17T03:01:15.744771+08:00",
+   "change_type": "new",
+   "key": "3.79.55|FL116029",
+   "job_number": "FL116029",
+   "title": "翡翠水庫資訊安全管理系統(ISMS)制度維護",
+   "unit_name": "臺北翡翠水庫管理局",
+   "detail": {}
+  },
+  {
+   "event_id": 1425,
+   "at": "2026-12-17T03:01:16.385553+08:00",
+   "change_type": "new",
+   "key": "3.76.44.3.4|H115-35",
+   "job_number": "H115-35",
+   "title": "「116年度網站系統功能擴充及維護案」資訊服務採購案",
+   "unit_name": "新竹縣政府衛生局",
+   "detail": {}
+  },
+  {
+   "event_id": 1427,
+   "at": "2026-12-17T16:41:46.166136+08:00",
+   "change_type": "new",
+   "key": "A.5.24|HJ16264P",
+   "job_number": "HJ16264P",
+   "title": "建置數位健康管理平台",
+   "unit_name": "國防醫學大學",
+   "detail": {}
+  },
+  {
+   "event_id": 1428,
+   "at": "2026-12-17T16:41:46.731456+08:00",
+   "change_type": "new",
+   "key": "3.13.50.42|RHD1503001",
+   "job_number": "RHD1503001",
+   "title": "深澳文件掃描數位化作業案",
+   "unit_name": "台灣中油股份有限公司液化石油氣事業部",
+   "detail": {}
+  },
+  {
+   "event_id": 1429,
+   "at": "2026-12-17T16:41:47.275963+08:00",
+   "change_type": "new",
+   "key": "3.95.100.2|116C01",
+   "job_number": "116C01",
+   "title": "116年度培訓管理系統維護及新增功能委外服務案",
+   "unit_name": "臺南市政府公務人力發展中心",
+   "detail": {}
+  },
+  {
+   "event_id": 1430,
+   "at": "2026-12-17T16:41:47.823418+08:00",
+   "change_type": "new",
+   "key": "3.13.31.81|TPC-350-1151215-01",
+   "job_number": "TPC-350-1151215-01",
+   "title": "核一廠緊急柴油機系統維護工作(機械部份)",
+   "unit_name": "台灣電力股份有限公司第一核能發電廠",
+   "detail": {}
+  },
+  {
+   "event_id": 1431,
+   "at": "2026-12-17T16:41:51.936330+08:00",
+   "change_type": "new",
+   "key": "3.13.31|TPC-014-1151216-01",
+   "job_number": "TPC-014-1151216-01",
+   "title": "116年文物典藏管理系統維護案",
+   "unit_name": "台灣電力股份有限公司",
+   "detail": {}
+  },
+  {
+   "event_id": 1432,
+   "at": "2026-12-17T16:41:53.033260+08:00",
+   "change_type": "new",
+   "key": "A.15.1.11|116001006",
+   "job_number": "116001006",
+   "title": "116年度資訊機房環控系統維護案",
+   "unit_name": "交通部觀光署雲嘉南濱海國家風景區管理處",
+   "detail": {}
+  },
+  {
+   "event_id": 1433,
+   "at": "2026-12-17T16:41:53.582140+08:00",
+   "change_type": "new",
+   "key": "3.76.53.63|1151217-01",
+   "job_number": "1151217-01",
+   "title": "116年內埔鄉各村廣播器系統維護勞務採購案(開口契約)",
+   "unit_name": "屏東縣內埔鄉公所",
+   "detail": {}
+  },
+  {
+   "event_id": 1434,
+   "at": "2026-12-17T16:41:54.127594+08:00",
+   "change_type": "new",
+   "key": "A.21.100.1|1151217",
+   "job_number": "1151217",
+   "title": "116年照護管理系統資訊服務",
+   "unit_name": "衛生福利部北區老人之家",
+   "detail": {}
+  },
+  {
+   "event_id": 1435,
+   "at": "2026-12-17T16:41:58.235079+08:00",
+   "change_type": "new",
+   "key": "3.80.46|1151125-1",
+   "job_number": "1151125-1",
+   "title": "116年桃園市政資料庫查詢系統維運案",
+   "unit_name": "桃園市政府智慧城鄉發展委員會",
+   "detail": {}
+  },
+  {
+   "event_id": 1436,
+   "at": "2026-12-17T16:41:59.330834+08:00",
+   "change_type": "new",
+   "key": "3.79.71|DOCMS11609",
+   "job_number": "DOCMS11609",
+   "title": "116年度「徵兵處理流程進度查詢系統維護契約案",
+   "unit_name": "臺北市政府兵役局",
+   "detail": {}
+  },
+  {
+   "event_id": 1437,
+   "at": "2026-12-17T16:41:59.879057+08:00",
+   "change_type": "new",
+   "key": "A.5.7|HA16010P018",
+   "job_number": "HA16010P018",
+   "title": "116年國軍退離職人員管制系統維護暨功能精進",
+   "unit_name": "國防部全民防衛動員署",
+   "detail": {}
+  },
+  {
+   "event_id": 1438,
+   "at": "2026-12-17T16:42:06.173628+08:00",
+   "change_type": "corrected",
+   "key": "3.79.76.4|L116003",
+   "job_number": "L116003",
+   "title": "116年新職業訓練管理資訊系統維護",
+   "unit_name": "臺北市職能發展學院",
+   "detail": {
+    "type": "公開取得報價單或企劃書更正公告"
+   }
+  },
+  {
+   "event_id": 1439,
+   "at": "2026-12-17T16:42:10.295234+08:00",
+   "change_type": "corrected",
+   "key": "3.13.31.82|CP-ERF-1151214",
+   "job_number": "CP-ERF-1151214",
+   "title": "核二廠ERF 網頁系統更新案",
+   "unit_name": "台灣電力股份有限公司第二核能發電廠",
+   "detail": {
+    "type": "公開徵求廠商提供參考資料更正公告"
+   }
+  },
+  {
+   "event_id": 1440,
+   "at": "2026-12-17T16:42:11.938726+08:00",
+   "change_type": "unawardable",
+   "key": "3.13.50|C0815B060",
+   "job_number": "C0815B060",
+   "title": "AI輔助程式開發軟體",
+   "unit_name": "台灣中油股份有限公司",
+   "detail": {
+    "type": "無法決標公告"
+   }
+  },
+  {
+   "event_id": 1441,
+   "at": "2026-12-17T16:42:16.027384+08:00",
+   "change_type": "deadline_extended",
+   "key": "3.92.41|TNNUA115018",
+   "job_number": "TNNUA115018",
+   "title": "116年度圖書館自動化系統維護案",
+   "unit_name": "國立臺南藝術大學",
+   "detail": {
+    "from": "2026-12-15",
+    "to": "2026-12-22"
+   }
+  },
+  {
+   "event_id": 1442,
+   "at": "2026-12-17T16:42:16.583168+08:00",
+   "change_type": "unawardable",
+   "key": "3.76.58.3.5|11508139",
+   "job_number": "11508139",
+   "title": "薪資暨出納管理系統建置案",
+   "unit_name": "新竹市環境保護局",
+   "detail": {
+    "type": "無法決標公告"
+   }
+  },
+  {
+   "event_id": 1443,
+   "at": "2026-12-17T16:42:17.702137+08:00",
+   "change_type": "deadline_extended",
+   "key": "3.82.11.1|1151217B",
+   "job_number": "1151217B",
+   "title": "新北市性騷擾防治管理系統開發案",
+   "unit_name": "新北市政府採購處",
+   "detail": {
+    "from": "2026-12-17",
+    "to": "2026-12-22"
+   }
+  },
+  {
+   "event_id": 1444,
+   "at": "2026-12-17T16:42:18.251740+08:00",
+   "change_type": "awarded",
+   "key": "3.76.42|1150207620",
+   "job_number": "1150207620",
+   "title": "115年宜蘭縣政府科技競賽暨數位學習推廣活動案",
+   "unit_name": "宜蘭縣政府",
+   "detail": {
+    "amount": 1315650,
+    "vendor": "群曜數位科技股份有限公司 (ChyunYao Digitalization Technology INC.)"
+   }
+  },
+  {
+   "event_id": 1445,
+   "at": "2026-12-17T16:42:22.902043+08:00",
+   "change_type": "unawardable",
+   "key": "A.7.8.4|115BE1231",
+   "job_number": "115BE1231",
+   "title": "高雄關資訊安全管理系統暨個人資料保護委外維護服務案",
+   "unit_name": "財政部關務署高雄關",
+   "detail": {
+    "type": "無法決標公告"
+   }
+  },
+  {
+   "event_id": 1447,
+   "at": "2026-12-17T16:42:29.206986+08:00",
+   "change_type": "awarded",
+   "key": "3.32.82|CP15127",
+   "job_number": "CP15127",
+   "title": "資訊安全管理系統（ISMS）維運委託服務案1式",
+   "unit_name": "高雄榮民總醫院",
+   "detail": {
+    "amount": 850000,
+    "vendor": "天雷科技有限公司"
+   }
+  },
+  {
+   "event_id": 1450,
+   "at": "2026-12-17T16:42:30.304511+08:00",
+   "change_type": "awarded",
+   "key": "3.80.17|115A26",
+   "job_number": "115A26",
+   "title": "115、116年度商業暨商品標示稽查管理系統(含倉儲平台)維護擴充案",
+   "unit_name": "桃園市政府經濟發展局",
+   "detail": {
+    "amount": 1260000,
+    "vendor": "澄凜企業股份有限公司"
+   }
+  },
+  {
+   "event_id": 1452,
+   "at": "2026-12-17T16:42:35.482908+08:00",
+   "change_type": "awarded",
+   "key": "5.100.2|11511-07",
+   "job_number": "11511-07",
+   "title": "法官學院116年度中文法學線上資料庫採購案",
+   "unit_name": "法官學院",
+   "detail": {
+    "amount": 1335600,
+    "vendor": "元照出版有限公司"
+   }
+  },
+  {
+   "event_id": 1455,
+   "at": "2026-12-17T16:42:40.666990+08:00",
+   "change_type": "awarded",
+   "key": "3.9.20.1|PA2601002",
+   "job_number": "PA2601002",
+   "title": "外科手術規劃平台1組",
+   "unit_name": "國立臺灣大學醫學院附設醫院",
+   "detail": {
+    "amount": 2500000,
+    "vendor": "奧啓迪科技股份有限公司 (DeepQ Technology Corp.)"
+   }
+  },
+  {
+   "event_id": 1456,
+   "at": "2026-12-17T16:42:41.764252+08:00",
+   "change_type": "deadline_extended",
+   "key": "3.10.90.35DD|0261",
+   "job_number": "0261",
+   "title": "LifeKidney 院內腎臟病代理式AI 臨床路徑、治理架構與技術設計服務",
+   "unit_name": "私立中國醫藥大學",
+   "detail": {
+    "from": "2026-12-09",
+    "to": "2026-12-24"
+   }
+  },
+  {
+   "event_id": 1457,
+   "at": "2026-12-17T16:42:42.315114+08:00",
+   "change_type": "awarded",
+   "key": "3.87.43|116B-01",
+   "job_number": "116B-01",
+   "title": "116年度臺中市政府陳情整合平台維護與功能擴充案",
+   "unit_name": "臺中市政府數位發展局",
+   "detail": {
+    "amount": 1640000,
+    "vendor": "米克資訊股份有限公司 (MICK CO., Ltd)"
+   }
+  },
+  {
+   "event_id": 1458,
+   "at": "2026-12-17T16:42:46.964826+08:00",
+   "change_type": "awarded",
+   "key": "3.13|11514002330",
+   "job_number": "11514002330",
+   "title": "經濟部「116年人力資源管理資訊系統客製化模組及人事服務網維護作業案」",
+   "unit_name": "經濟部",
+   "detail": {
+    "amount": 1107000,
+    "vendor": "凌群電腦股份有限公司台中分公司"
+   }
+  },
+  {
+   "event_id": 1459,
+   "at": "2026-12-17T16:42:47.528157+08:00",
+   "change_type": "awarded",
+   "key": "3.13.31.47|3801500207",
+   "job_number": "3801500207",
+   "title": "115~116年7號機SCR分析儀校正與系統維護工作",
+   "unit_name": "台灣電力股份有限公司大潭發電廠",
+   "detail": {
+    "amount": 7284900,
+    "vendor": "睿普工程股份有限公司"
+   }
+  },
+  {
+   "event_id": 1460,
+   "at": "2026-12-17T16:42:52.162006+08:00",
+   "change_type": "awarded",
+   "key": "A.7.32|B115-042-00R",
+   "job_number": "B115-042-00R",
+   "title": "115年度標購資產經營管理系統維護服務",
+   "unit_name": "臺灣土地銀行股份有限公司",
+   "detail": {
+    "amount": 795000,
+    "vendor": "資通電腦股份有限公司 (Ares International Corporation)"
+   }
+  },
+  {
+   "event_id": 1462,
+   "at": "2026-12-17T16:42:54.354631+08:00",
+   "change_type": "awarded",
+   "key": "3.79.27|11631057K05",
+   "job_number": "11631057K05",
+   "title": "116年EAS會計系統及小額請購核銷系統維護勞務採購(含數量及年度擴充)",
+   "unit_name": "臺北自來水事業處",
+   "detail": {
+    "amount": 3082201,
+    "vendor": "國興資訊股份有限公司"
+   }
+  },
+  {
+   "event_id": 1463,
+   "at": "2026-12-17T23:15:06.337081+08:00",
+   "change_type": "awarded",
+   "key": "A.17.2.2|116Y036",
+   "job_number": "116Y036",
+   "title": "116年職前訓練智能管理系統維護服務案",
+   "unit_name": "勞動部勞動力發展署桃竹苗分署",
+   "detail": {
+    "amount": 1247400,
+    "vendor": "亞太資電科技股份有限公司"
+   }
+  },
+  {
+   "event_id": 1464,
+   "at": "2026-12-18T16:36:05.060797+08:00",
+   "change_type": "new",
+   "key": "3.80.11|1151112-3",
+   "job_number": "1151112-3",
+   "title": "116年度資料共享平台維護暨功能擴充案",
+   "unit_name": "桃園市政府工務局",
+   "detail": {}
+  },
+  {
+   "event_id": 1465,
+   "at": "2026-12-18T16:36:12.215545+08:00",
+   "change_type": "new",
+   "key": "3.87.40|B11600006",
+   "job_number": "B11600006",
+   "title": "智慧鐵道雲平台建置案",
+   "unit_name": "臺中捷運股份有限公司",
+   "detail": {}
+  },
+  {
+   "event_id": 1466,
+   "at": "2026-12-18T16:36:12.815829+08:00",
+   "change_type": "new",
+   "key": "3.87.43|116B-04",
+   "job_number": "116B-04",
+   "title": "116年度卡務系統維護及功能擴充案",
+   "unit_name": "臺中市政府數位發展局",
+   "detail": {}
+  },
+  {
+   "event_id": 1467,
+   "at": "2026-12-18T16:36:13.406746+08:00",
+   "change_type": "new",
+   "key": "A.17.2|wda1150274",
+   "job_number": "wda1150274",
+   "title": "116年度全國職務再設計資訊管理應用系統維護及管理計畫",
+   "unit_name": "勞動部勞動力發展署",
+   "detail": {}
+  },
+  {
+   "event_id": 1468,
+   "at": "2026-12-18T16:36:17.578768+08:00",
+   "change_type": "new",
+   "key": "3.76.49|1152R10048",
+   "job_number": "1152R10048",
+   "title": "116年度雲林縣政府「AI可信引用客服系統」採購案",
+   "unit_name": "雲林縣政府",
+   "detail": {}
+  },
+  {
+   "event_id": 1469,
+   "at": "2026-12-18T16:36:18.166636+08:00",
+   "change_type": "new",
+   "key": "A.47.2|116-C-36",
+   "job_number": "116-C-36",
+   "title": "116年度海洋保育類野生動物利用與管理系統維運委外服務",
+   "unit_name": "海洋委員會海洋保育署",
+   "detail": {}
+  },
+  {
+   "event_id": 1470,
+   "at": "2026-12-18T16:36:18.759573+08:00",
+   "change_type": "new",
+   "key": "3.76.54|115403330831",
+   "job_number": "115403330831",
+   "title": "臺東縣稅務局--116年度雲端视訊即時發(單)證服務平台系統維護案",
+   "unit_name": "臺東縣政府",
+   "detail": {}
+  },
+  {
+   "event_id": 1471,
+   "at": "2026-12-18T16:36:19.350716+08:00",
+   "change_type": "new",
+   "key": "3.76.54|115403330833",
+   "job_number": "115403330833",
+   "title": "臺東縣稅務局--116年度「便民服務網頁及地方稅務系統」勞務委任維護作業",
+   "unit_name": "臺東縣政府",
+   "detail": {}
+  },
+  {
+   "event_id": 1472,
+   "at": "2026-12-18T16:36:19.951539+08:00",
+   "change_type": "new",
+   "key": "3.82.22.1|002-115-3-4-16",
+   "job_number": "002-115-3-4-16",
+   "title": "116年新北市政府雲端會議室系統維運委外服務",
+   "unit_name": "新北市政府資訊中心",
+   "detail": {}
+  },
+  {
+   "event_id": 1473,
+   "at": "2026-12-18T16:36:30.068522+08:00",
+   "change_type": "new",
+   "key": "A.13.6.1|115C84",
+   "job_number": "115C84",
+   "title": "116年度北區水資源經營管理平台維護更新",
+   "unit_name": "經濟部水利署北區水資源分署",
+   "detail": {}
+  },
+  {
+   "event_id": 1474,
+   "at": "2026-12-18T16:36:30.659566+08:00",
+   "change_type": "new",
+   "key": "3.97.12|3428",
+   "job_number": "3428",
+   "title": "高雄市政府社會局委託辦理「116年高雄市公共托育機構線上報名系統維護暨功能增修案」資訊服務採購",
+   "unit_name": "高雄市政府社會局",
+   "detail": {}
+  },
+  {
+   "event_id": 1475,
+   "at": "2026-12-18T16:36:37.210249+08:00",
+   "change_type": "deadline_extended",
+   "key": "3.76.58.3.5|11508139",
+   "job_number": "11508139",
+   "title": "薪資暨出納管理系統建置案",
+   "unit_name": "新竹市環境保護局",
+   "detail": {
+    "from": "2026-12-16",
+    "to": "2026-12-23"
+   }
+  },
+  {
+   "event_id": 1476,
+   "at": "2026-12-18T16:36:37.803573+08:00",
+   "change_type": "deadline_extended",
+   "key": "3.79.75|116006",
+   "job_number": "116006",
+   "title": "116年度臺北市政府消費者保護業務資訊管理系統功能增修與維護委託資訊服務案",
+   "unit_name": "臺北市政府法務局",
+   "detail": {
+    "from": "2026-12-14",
+    "to": "2026-12-21"
+   }
+  },
+  {
+   "event_id": 1477,
+   "at": "2026-12-18T16:36:42.572400+08:00",
+   "change_type": "awarded",
+   "key": "3.87.8.4|115006",
+   "job_number": "115006",
+   "title": "臺中市116學年度公立幼兒園及非營利幼兒園招生E化作業系統維護與功能擴充委外服務",
+   "unit_name": "臺中市神岡區豐洲國民小學",
+   "detail": {
+    "amount": 346000,
+    "vendor": "辛太科技有限公司"
+   }
+  },
+  {
+   "event_id": 1478,
+   "at": "2026-12-18T16:36:44.957443+08:00",
+   "change_type": "unawardable",
+   "key": "3.79.62|B16A01224",
+   "job_number": "B16A01224",
+   "title": "地震即時警報系統維護與調校工作",
+   "unit_name": "臺北大眾捷運股份有限公司",
+   "detail": {
+    "type": "無法決標公告"
+   }
+  },
+  {
+   "event_id": 1479,
+   "at": "2026-12-18T16:36:45.550585+08:00",
+   "change_type": "awarded",
+   "key": "3.92.1.81|Nnk1151207",
+   "job_number": "Nnk1151207",
+   "title": "116年校務行政系統維護勞務採購",
+   "unit_name": "國立南科國際實驗高級中學",
+   "detail": {
+    "amount": 320000,
+    "vendor": "欣河資訊有限公司"
+   }
+  },
+  {
+   "event_id": 1480,
+   "at": "2026-12-18T16:36:49.726635+08:00",
+   "change_type": "deadline_extended",
+   "key": "A.7.8.4|115BE1231",
+   "job_number": "115BE1231",
+   "title": "高雄關資訊安全管理系統暨個人資料保護委外維護服務案",
+   "unit_name": "財政部關務署高雄關",
+   "detail": {
+    "from": "2026-12-15",
+    "to": "2026-12-22"
+   }
+  },
+  {
+   "event_id": 1481,
+   "at": "2026-12-18T16:36:50.317526+08:00",
+   "change_type": "awarded",
+   "key": "3.79.11.5|115002006",
+   "job_number": "115002006",
+   "title": "116年度公文檔案管理作業委外服務採購案",
+   "unit_name": "臺北市政府工務局衛生下水道工程處",
+   "detail": {
+    "amount": 1489856,
+    "vendor": "元安資訊整合有限公司"
+   }
+  },
+  {
+   "event_id": 1482,
+   "at": "2026-12-18T16:36:55.082584+08:00",
+   "change_type": "awarded",
+   "key": "A.5.5.1|HI16035P020",
+   "job_number": "HI16035P020",
+   "title": "廣播節目編播系統維護",
+   "unit_name": "國防部軍事情報局",
+   "detail": {
+    "amount": 499998,
+    "vendor": "軍力科技有限公司"
+   }
+  },
+  {
+   "event_id": 1483,
+   "at": "2026-12-18T16:36:58.044374+08:00",
+   "change_type": "awarded",
+   "key": "03724606|TMU115-124",
+   "job_number": "TMU115-124",
+   "title": "續訂醫學資料庫ClinicalKey",
+   "unit_name": "臺北醫學大學",
+   "detail": {
+    "amount": 2531766,
+    "vendor": "Elsevier B.V."
+   }
+  },
+  {
+   "event_id": 1484,
+   "at": "2026-12-18T16:37:02.811545+08:00",
+   "change_type": "awarded",
+   "key": "3.87.40|B11600003",
+   "job_number": "B11600003",
+   "title": "行動裝置應用軟體系統維護及功能擴充工作",
+   "unit_name": "臺中捷運股份有限公司",
+   "detail": {
+    "amount": 842100,
+    "vendor": "台灣鴻果有限公司"
+   }
+  },
+  {
+   "event_id": 1485,
+   "at": "2026-12-18T16:37:07.590582+08:00",
+   "change_type": "unawardable",
+   "key": "3.76.44.55|11509M03",
+   "job_number": "11509M03",
+   "title": "「湖口鄉公所機房搬遷建置」委託資訊服務案",
+   "unit_name": "新竹縣湖口鄉公所",
+   "detail": {
+    "type": "無法決標公告"
+   }
+  },
+  {
+   "event_id": 1486,
+   "at": "2026-12-18T16:37:10.547358+08:00",
+   "change_type": "unawardable",
+   "key": "3.5.49|EV16015P015",
+   "job_number": "EV16015P015",
+   "title": "洞內外發電機系統維護",
+   "unit_name": "國防部空軍司令部",
+   "detail": {
+    "type": "無法決標公告"
+   }
+  },
+  {
+   "event_id": 1487,
+   "at": "2026-12-18T16:37:15.312283+08:00",
+   "change_type": "awarded",
+   "key": "3.87.5.79|115-06",
+   "job_number": "115-06",
+   "title": "115年度充實設施設備-IP多媒體校園資訊發布系統建置",
+   "unit_name": "臺中市立龍井國民中學",
+   "detail": {
+    "amount": 2420000,
+    "vendor": "台信事務儀器有限公司"
+   }
+  },
+  {
+   "event_id": 1488,
+   "at": "2026-12-18T16:37:15.911680+08:00",
+   "change_type": "awarded",
+   "key": "3.9.20|1151028",
+   "job_number": "1151028",
+   "title": "115年臺灣大學 TANet DDoS 攻擊資安防禦系統建置服務案",
+   "unit_name": "國立臺灣大學",
+   "detail": {
+    "amount": 19950000,
+    "vendor": "軍崴科技股份有限公司"
+   }
+  },
+  {
+   "event_id": 1489,
+   "at": "2026-12-18T16:37:15.911680+08:00",
+   "change_type": "corrected",
+   "key": "3.9.20|1151028",
+   "job_number": "1151028",
+   "title": "115年臺灣大學 TANet DDoS 攻擊資安防禦系統建置服務案",
+   "unit_name": "國立臺灣大學",
+   "detail": {
+    "type": "更正決標公告"
+   }
+  },
+  {
+   "event_id": 1490,
+   "at": "2026-12-18T16:37:20.083763+08:00",
+   "change_type": "awarded",
+   "key": "3.7.1|NTA11604",
+   "job_number": "NTA11604",
+   "title": "116年度中央統籌分配稅款相關系統維護服務案",
+   "unit_name": "財政部國庫署",
+   "detail": {
+    "amount": 1232000,
+    "vendor": "康大資訊股份有限公司 (Kang Da Information Inc.)"
+   }
+  },
+  {
+   "event_id": 1491,
+   "at": "2026-12-18T16:37:21.270439+08:00",
+   "change_type": "awarded",
+   "key": "3.76.55|SC1150020894",
+   "job_number": "SC1150020894",
+   "title": "115年度65歲以上長者假牙補助系統建置案",
+   "unit_name": "花蓮縣政府",
+   "detail": {
+    "amount": 1200000,
+    "vendor": "旭祐科技股份有限公司"
+   }
+  },
+  {
+   "event_id": 1492,
+   "at": "2026-12-18T16:37:21.859617+08:00",
+   "change_type": "awarded",
+   "key": "3.82.11.1|1151113C",
+   "job_number": "1151113C",
+   "title": "116年度新北市政府數位化輿情系統服務案",
+   "unit_name": "新北市政府採購處",
+   "detail": {
+    "amount": 1306000,
+    "vendor": "潤利艾克曼國際事業有限公司"
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "key": "3.80.11|1151112-3",
+   "doc_id_hint": "pcc-1151112-3",
+   "unit_id": "3.80.11",
+   "job_number": "1151112-3",
+   "unit_name": "桃園市政府工務局",
+   "title": "116年度資料共享平台維護暨功能擴充案",
+   "school": false,
+   "matched_keywords": [
+    "平台"
+   ],
+   "status": "open",
+   "latest_type": "經公開評選或公開徵求之限制性招標公告",
+   "stage": "tender",
+   "award_method": "準用最有利標",
+   "priority": true,
+   "priority_rank": 2,
+   "priority_bonus": 10,
+   "priority_labels": [
+    "公開評選+10"
+   ],
+   "priority_tier": {
+    "name": "公開評選",
+    "rank": 2,
+    "bonus": 10,
+    "note": "評選制，不以最低價決標"
+   },
+   "lowest_bid": false,
+   "budget": 2000000,
+   "deadline": "2026-12-30",
+   "category": "勞務類849-其他電腦服務",
+   "method": "經公開評選或公開徵求之限制性招標",
+   "procurement_type": "非屬財物之工程或勞務",
+   "publish_date": "2026-12-18",
+   "location": "桃園市(非原住民地區)",
+   "award_vendor": null,
+   "award_amount": null,
+   "official_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzE4Njk",
+   "bid_bond": {
+    "required": false,
+    "text": "否"
+   },
+   "perf_bond": {
+    "required": false,
+    "text": "否"
+   },
+   "payment_notes": [],
+   "perf_period": "116年1月1日起（如決標日超過116年1月1日，則以決標次日起算）至116年12月31日(實際文件交付日期至117年1月5日)",
+   "contract_template": "是",
+   "no_bonds": true,
+   "first_seen": "2026-12-18T16:35:51.783579+08:00",
+   "notice_history": [
+    {
+     "date": "20261218",
+     "type": "經公開評選或公開徵求之限制性招標公告"
+    }
+   ],
+   "evidence": {
+    "award_method": "招標資料:決標方式=準用最有利標",
+    "bid_bond": "領投開標:是否須繳納押標金=否",
+    "budget": "採購資料:預算金額=2,000,000元",
+    "category": "採購資料:標的分類=勞務類849-其他電腦服務",
+    "contract_template": "其他:本案採購契約是否採用主管機關訂定之範本=是",
+    "deadline": "領投開標:截止投標=115/12/30 09:00",
+    "method": "招標資料:招標方式=經公開評選或公開徵求之限制性招標",
+    "perf_bond": "領投開標:是否須繳納履約保證金=否",
+    "perf_period": "其他:履約期限=116年1月1日起（如決標日超過116年1月1日，則以決標次日起算）至116年12月31日(實際文件交付日期至117年1月5日)",
+    "procurement_type": "採購資料:財物採購性質=非屬財物之工程或勞務",
+    "publish_date": "招標資料:公告日=115/12/18",
+    "remote_hint": "其他:履約地點=桃園市(非原住民地區)"
+   }
+  },
+  {
+   "key": "3.87.40|B11600006",
+   "doc_id_hint": "pcc-B11600006",
+   "unit_id": "3.87.40",
+   "job_number": "B11600006",
+   "unit_name": "臺中捷運股份有限公司",
+   "title": "智慧鐵道雲平台建置案",
+   "school": false,
+   "matched_keywords": [
+    "平台"
+   ],
+   "status": "open",
+   "latest_type": "公開徵求廠商提供參考資料公告",
+   "stage": "rfi",
+   "award_method": null,
+   "priority": false,
+   "priority_rank": null,
+   "priority_bonus": 0,
+   "priority_labels": [],
+   "priority_tier": null,
+   "lowest_bid": false,
+   "budget": null,
+   "deadline": null,
+   "category": null,
+   "method": null,
+   "procurement_type": null,
+   "publish_date": null,
+   "location": null,
+   "award_vendor": null,
+   "award_amount": null,
+   "official_url": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261218&fn=PPW-1-70126574.xml",
+   "bid_bond": null,
+   "perf_bond": null,
+   "payment_notes": [],
+   "perf_period": null,
+   "contract_template": null,
+   "no_bonds": false,
+   "first_seen": "2026-12-18T16:35:51.783579+08:00",
+   "notice_history": [
+    {
+     "date": "20261218",
+     "type": "公開徵求廠商提供參考資料公告"
+    }
+   ],
+   "evidence": {}
+  },
+  {
+   "key": "3.87.43|116B-04",
+   "doc_id_hint": "pcc-116B-04",
+   "unit_id": "3.87.43",
+   "job_number": "116B-04",
+   "unit_name": "臺中市政府數位發展局",
+   "title": "116年度卡務系統維護及功能擴充案",
+   "school": false,
+   "matched_keywords": [
+    "系統維護"
+   ],
+   "status": "open",
+   "latest_type": "公開取得報價單或企劃書公告",
+   "stage": "tender",
+   "award_method": "參考最有利標精神",
+   "priority": true,
+   "priority_rank": 1,
+   "priority_bonus": 15,
+   "priority_labels": [
+    "公開取得+15"
+   ],
+   "priority_tier": {
+    "name": "公開取得",
+    "rank": 1,
+    "bonus": 15,
+    "note": "未達公告金額（150 萬以下）的中小型標案，最符合團隊規模"
+   },
+   "lowest_bid": false,
+   "budget": 850000,
+   "deadline": "2026-12-22",
+   "category": "勞務類842-軟體執行服務",
+   "method": "公開取得報價單或企劃書",
+   "procurement_type": "非屬財物之工程或勞務",
+   "publish_date": "2026-12-18",
+   "location": "臺中市(非原住民地區)",
+   "award_vendor": null,
+   "award_amount": null,
+   "official_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjkxNDA",
+   "bid_bond": {
+    "required": false,
+    "text": "否"
+   },
+   "perf_bond": {
+    "required": false,
+    "text": "否"
+   },
+   "payment_notes": [],
+   "perf_period": "自機關通知日起至116年12月31日",
+   "contract_template": "是",
+   "no_bonds": true,
+   "first_seen": "2026-12-18T16:35:51.783579+08:00",
+   "notice_history": [
+    {
+     "date": "20261218",
+     "type": "公開取得報價單或企劃書公告"
+    }
+   ],
+   "evidence": {
+    "award_method": "招標資料:決標方式=參考最有利標精神",
+    "bid_bond": "領投開標:是否須繳納押標金=否",
+    "budget": "採購資料:預算金額=850,000元",
+    "category": "採購資料:標的分類=勞務類842-軟體執行服務",
+    "contract_template": "其他:本案採購契約是否採用主管機關訂定之範本=是",
+    "deadline": "領投開標:截止投標=115/12/22 17:00",
+    "method": "招標資料:招標方式=公開取得報價單或企劃書",
+    "perf_bond": "領投開標:是否須繳納履約保證金=否",
+    "perf_period": "其他:履約期限=自機關通知日起至116年12月31日",
+    "procurement_type": "採購資料:財物採購性質=非屬財物之工程或勞務",
+    "publish_date": "招標資料:公告日=115/12/18",
+    "remote_hint": "其他:履約地點=臺中市(非原住民地區)"
+   }
+  },
+  {
+   "key": "A.17.2|wda1150274",
+   "doc_id_hint": "pcc-wda1150274",
+   "unit_id": "A.17.2",
+   "job_number": "wda1150274",
+   "unit_name": "勞動部勞動力發展署",
+   "title": "116年度全國職務再設計資訊管理應用系統維護及管理計畫",
+   "school": false,
+   "matched_keywords": [
+    "系統維護"
+   ],
+   "status": "open",
+   "latest_type": "公開取得報價單或企劃書公告",
+   "stage": "tender",
+   "award_method": "參考最有利標精神",
+   "priority": true,
+   "priority_rank": 1,
+   "priority_bonus": 15,
+   "priority_labels": [
+    "公開取得+15"
+   ],
+   "priority_tier": {
+    "name": "公開取得",
+    "rank": 1,
+    "bonus": 15,
+    "note": "未達公告金額（150 萬以下）的中小型標案，最符合團隊規模"
+   },
+   "lowest_bid": false,
+   "budget": 1398880,
+   "deadline": "2026-12-22",
+   "category": "勞務類911-政府行政服務",
+   "method": "公開取得報價單或企劃書",
+   "procurement_type": "非屬財物之工程或勞務",
+   "publish_date": "2026-12-18",
+   "location": "新北市(非原住民地區)",
+   "award_vendor": null,
+   "award_amount": null,
+   "official_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzA0MjQ",
+   "bid_bond": {
+    "required": false,
+    "text": "否"
+   },
+   "perf_bond": {
+    "required": false,
+    "text": "否"
+   },
+   "payment_notes": [],
+   "perf_period": "116年1月1日至116年12月31日止",
+   "contract_template": "是",
+   "no_bonds": true,
+   "first_seen": "2026-12-18T16:35:51.783579+08:00",
+   "notice_history": [
+    {
+     "date": "20261218",
+     "type": "公開取得報價單或企劃書公告"
+    }
+   ],
+   "evidence": {
+    "award_method": "招標資料:決標方式=參考最有利標精神",
+    "bid_bond": "領投開標:是否須繳納押標金=否",
+    "budget": "採購資料:預算金額=1,398,880元",
+    "category": "採購資料:標的分類=勞務類911-政府行政服務",
+    "contract_template": "其他:本案採購契約是否採用主管機關訂定之範本=是",
+    "deadline": "領投開標:截止投標=115/12/22 17:00",
+    "method": "招標資料:招標方式=公開取得報價單或企劃書",
+    "perf_bond": "領投開標:是否須繳納履約保證金=否",
+    "perf_period": "其他:履約期限=116年1月1日至116年12月31日止",
+    "procurement_type": "採購資料:財物採購性質=非屬財物之工程或勞務",
+    "publish_date": "招標資料:公告日=115/12/18",
+    "remote_hint": "其他:履約地點=新北市(非原住民地區)"
+   }
+  },
+  {
+   "key": "3.76.49|1152R10048",
+   "doc_id_hint": "pcc-1152R10048",
+   "unit_id": "3.76.49",
+   "job_number": "1152R10048",
+   "unit_name": "雲林縣政府",
+   "title": "116年度雲林縣政府「AI可信引用客服系統」採購案",
+   "school": false,
+   "matched_keywords": [
+    "AI"
+   ],
+   "status": "open",
+   "latest_type": "公開取得報價單或企劃書公告",
+   "stage": "tender",
+   "award_method": "參考最有利標精神",
+   "priority": true,
+   "priority_rank": 1,
+   "priority_bonus": 15,
+   "priority_labels": [
+    "公開取得+15"
+   ],
+   "priority_tier": {
+    "name": "公開取得",
+    "rank": 1,
+    "bonus": 15,
+    "note": "未達公告金額（150 萬以下）的中小型標案，最符合團隊規模"
+   },
+   "lowest_bid": false,
+   "budget": 1000000,
+   "deadline": "2026-12-29",
+   "category": "勞務類849-其他電腦服務",
+   "method": "公開取得報價單或企劃書",
+   "procurement_type": "非屬財物之工程或勞務",
+   "publish_date": "2026-12-18",
+   "location": "雲林縣(非原住民地區)",
+   "award_vendor": null,
+   "award_amount": null,
+   "official_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzA3Njc",
+   "bid_bond": {
+    "required": false,
+    "text": "否"
+   },
+   "perf_bond": {
+    "required": false,
+    "text": "否"
+   },
+   "payment_notes": [],
+   "perf_period": "116年1月1日至116年12月15日",
+   "contract_template": "是",
+   "no_bonds": true,
+   "first_seen": "2026-12-18T16:35:51.783579+08:00",
+   "notice_history": [
+    {
+     "date": "20261218",
+     "type": "公開取得報價單或企劃書公告"
+    }
+   ],
+   "evidence": {
+    "award_method": "招標資料:決標方式=參考最有利標精神",
+    "bid_bond": "領投開標:是否須繳納押標金=否",
+    "budget": "採購資料:預算金額=1,000,000元",
+    "category": "採購資料:標的分類=勞務類849-其他電腦服務",
+    "contract_template": "其他:本案採購契約是否採用主管機關訂定之範本=是",
+    "deadline": "領投開標:截止投標=115/12/29 08:30",
+    "method": "招標資料:招標方式=公開取得報價單或企劃書",
+    "perf_bond": "領投開標:是否須繳納履約保證金=否",
+    "perf_period": "其他:履約期限=116年1月1日至116年12月15日",
+    "procurement_type": "採購資料:財物採購性質=非屬財物之工程或勞務",
+    "publish_date": "招標資料:公告日=115/12/18",
+    "remote_hint": "其他:履約地點=雲林縣(非原住民地區)"
+   }
+  },
+  {
+   "key": "A.47.2|116-C-36",
+   "doc_id_hint": "pcc-116-C-36",
+   "unit_id": "A.47.2",
+   "job_number": "116-C-36",
+   "unit_name": "海洋委員會海洋保育署",
+   "title": "116年度海洋保育類野生動物利用與管理系統維運委外服務",
+   "school": false,
+   "matched_keywords": [
+    "系統維運",
+    "管理系統"
+   ],
+   "status": "open",
+   "latest_type": "公開取得報價單或企劃書公告",
+   "stage": "tender",
+   "award_method": "參考最有利標精神",
+   "priority": true,
+   "priority_rank": 1,
+   "priority_bonus": 15,
+   "priority_labels": [
+    "公開取得+15"
+   ],
+   "priority_tier": {
+    "name": "公開取得",
+    "rank": 1,
+    "bonus": 15,
+    "note": "未達公告金額（150 萬以下）的中小型標案，最符合團隊規模"
+   },
+   "lowest_bid": false,
+   "budget": 1100000,
+   "deadline": "2026-12-24",
+   "category": "勞務類843-資料處理服務",
+   "method": "公開取得報價單或企劃書",
+   "procurement_type": "非屬財物之工程或勞務",
+   "publish_date": "2026-12-18",
+   "location": "高雄市(非原住民地區)",
+   "award_vendor": null,
+   "award_amount": null,
+   "official_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzEyNjc",
+   "bid_bond": {
+    "required": false,
+    "text": "否"
+   },
+   "perf_bond": {
+    "required": false,
+    "text": "否"
+   },
+   "payment_notes": [],
+   "perf_period": "自決標日起算至116年12月20日",
+   "contract_template": "是",
+   "no_bonds": true,
+   "first_seen": "2026-12-18T16:35:51.783579+08:00",
+   "notice_history": [
+    {
+     "date": "20261218",
+     "type": "公開取得報價單或企劃書公告"
+    }
+   ],
+   "evidence": {
+    "award_method": "招標資料:決標方式=參考最有利標精神",
+    "bid_bond": "領投開標:是否須繳納押標金=否",
+    "budget": "採購資料:預算金額=1,100,000元",
+    "category": "採購資料:標的分類=勞務類843-資料處理服務",
+    "contract_template": "其他:本案採購契約是否採用主管機關訂定之範本=是",
+    "deadline": "領投開標:截止投標=115/12/24 17:00",
+    "method": "招標資料:招標方式=公開取得報價單或企劃書",
+    "perf_bond": "領投開標:是否須繳納履約保證金=否",
+    "perf_period": "其他:履約期限=自決標日起算至116年12月20日",
+    "procurement_type": "採購資料:財物採購性質=非屬財物之工程或勞務",
+    "publish_date": "招標資料:公告日=115/12/18",
+    "remote_hint": "其他:履約地點=高雄市(非原住民地區)"
+   }
+  },
+  {
+   "key": "3.76.54|115403330831",
+   "doc_id_hint": "pcc-115403330831",
+   "unit_id": "3.76.54",
+   "job_number": "115403330831",
+   "unit_name": "臺東縣政府",
+   "title": "臺東縣稅務局--116年度雲端视訊即時發(單)證服務平台系統維護案",
+   "school": false,
+   "matched_keywords": [
+    "平台",
+    "系統維護"
+   ],
+   "status": "open",
+   "latest_type": "公開取得報價單或企劃書公告",
+   "stage": "tender",
+   "award_method": "最低標",
+   "priority": true,
+   "priority_rank": 1,
+   "priority_bonus": 25,
+   "priority_labels": [
+    "公開取得+15",
+    "最低標+10"
+   ],
+   "priority_tier": {
+    "name": "公開取得",
+    "rank": 1,
+    "bonus": 15,
+    "note": "未達公告金額（150 萬以下）的中小型標案，最符合團隊規模"
+   },
+   "lowest_bid": true,
+   "budget": 270000,
+   "deadline": "2026-12-28",
+   "category": "勞務類843-資料處理服務",
+   "method": "公開取得報價單或企劃書",
+   "procurement_type": "非屬財物之工程或勞務",
+   "publish_date": "2026-12-18",
+   "location": "臺東縣台東市(原住民地區)",
+   "award_vendor": null,
+   "award_amount": null,
+   "official_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzE4ODE",
+   "bid_bond": {
+    "required": false,
+    "text": "否"
+   },
+   "perf_bond": {
+    "required": true,
+    "text": "是"
+   },
+   "payment_notes": [],
+   "perf_period": "廠商應於機關簽約日至116年12月31日之期間內履行採購標的之供應。",
+   "contract_template": "是",
+   "no_bonds": false,
+   "first_seen": "2026-12-18T16:35:51.783579+08:00",
+   "notice_history": [
+    {
+     "date": "20261218",
+     "type": "公開取得報價單或企劃書公告"
+    }
+   ],
+   "evidence": {
+    "award_method": "招標資料:決標方式=最低標",
+    "bid_bond": "領投開標:是否須繳納押標金=否",
+    "budget": "採購資料:預算金額=270,000元",
+    "category": "採購資料:標的分類=勞務類843-資料處理服務",
+    "contract_template": "其他:本案採購契約是否採用主管機關訂定之範本=是",
+    "deadline": "領投開標:截止投標=115/12/28 17:00",
+    "method": "招標資料:招標方式=公開取得報價單或企劃書",
+    "perf_bond": "領投開標:是否須繳納履約保證金=是",
+    "perf_period": "其他:履約期限=廠商應於機關簽約日至116年12月31日之期間內履行採購標的之供應。",
+    "procurement_type": "採購資料:財物採購性質=非屬財物之工程或勞務",
+    "publish_date": "招標資料:公告日=115/12/18",
+    "remote_hint": "其他:履約地點=臺東縣台東市(原住民地區)"
+   }
+  },
+  {
+   "key": "3.76.54|115403330833",
+   "doc_id_hint": "pcc-115403330833",
+   "unit_id": "3.76.54",
+   "job_number": "115403330833",
+   "unit_name": "臺東縣政府",
+   "title": "臺東縣稅務局--116年度「便民服務網頁及地方稅務系統」勞務委任維護作業",
+   "school": false,
+   "matched_keywords": [
+    "網頁"
+   ],
+   "status": "open",
+   "latest_type": "公開取得報價單或企劃書公告",
+   "stage": "tender",
+   "award_method": "最低標",
+   "priority": true,
+   "priority_rank": 1,
+   "priority_bonus": 25,
+   "priority_labels": [
+    "公開取得+15",
+    "最低標+10"
+   ],
+   "priority_tier": {
+    "name": "公開取得",
+    "rank": 1,
+    "bonus": 15,
+    "note": "未達公告金額（150 萬以下）的中小型標案，最符合團隊規模"
+   },
+   "lowest_bid": true,
+   "budget": 265000,
+   "deadline": "2026-12-24",
+   "category": "勞務類843-資料處理服務",
+   "method": "公開取得報價單或企劃書",
+   "procurement_type": "非屬財物之工程或勞務",
+   "publish_date": "2026-12-18",
+   "location": "臺東縣台東市(原住民地區)",
+   "award_vendor": null,
+   "award_amount": null,
+   "official_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzIyNDI",
+   "bid_bond": {
+    "required": false,
+    "text": "否"
+   },
+   "perf_bond": {
+    "required": true,
+    "text": "是"
+   },
+   "payment_notes": [],
+   "perf_period": "廠商應於機關簽約日至116年12月31日之期間內履行採購標的之供應。",
+   "contract_template": "是",
+   "no_bonds": false,
+   "first_seen": "2026-12-18T16:35:51.783579+08:00",
+   "notice_history": [
+    {
+     "date": "20261218",
+     "type": "公開取得報價單或企劃書公告"
+    }
+   ],
+   "evidence": {
+    "award_method": "招標資料:決標方式=最低標",
+    "bid_bond": "領投開標:是否須繳納押標金=否",
+    "budget": "採購資料:預算金額=265,000元",
+    "category": "採購資料:標的分類=勞務類843-資料處理服務",
+    "contract_template": "其他:本案採購契約是否採用主管機關訂定之範本=是",
+    "deadline": "領投開標:截止投標=115/12/24 17:00",
+    "method": "招標資料:招標方式=公開取得報價單或企劃書",
+    "perf_bond": "領投開標:是否須繳納履約保證金=是",
+    "perf_period": "其他:履約期限=廠商應於機關簽約日至116年12月31日之期間內履行採購標的之供應。",
+    "procurement_type": "採購資料:財物採購性質=非屬財物之工程或勞務",
+    "publish_date": "招標資料:公告日=115/12/18",
+    "remote_hint": "其他:履約地點=臺東縣台東市(原住民地區)"
+   }
+  },
+  {
+   "key": "3.82.22.1|002-115-3-4-16",
+   "doc_id_hint": "pcc-002-115-3-4-16",
+   "unit_id": "3.82.22.1",
+   "job_number": "002-115-3-4-16",
+   "unit_name": "新北市政府資訊中心",
+   "title": "116年新北市政府雲端會議室系統維運委外服務",
+   "school": false,
+   "matched_keywords": [
+    "系統維運"
+   ],
+   "status": "open",
+   "latest_type": "公開取得報價單或企劃書公告",
+   "stage": "tender",
+   "award_method": "參考最有利標精神",
+   "priority": true,
+   "priority_rank": 1,
+   "priority_bonus": 15,
+   "priority_labels": [
+    "公開取得+15"
+   ],
+   "priority_tier": {
+    "name": "公開取得",
+    "rank": 1,
+    "bonus": 15,
+    "note": "未達公告金額（150 萬以下）的中小型標案，最符合團隊規模"
+   },
+   "lowest_bid": false,
+   "budget": 850540,
+   "deadline": "2026-12-24",
+   "category": "勞務類849-其他電腦服務",
+   "method": "公開取得報價單或企劃書",
+   "procurement_type": "非屬財物之工程或勞務",
+   "publish_date": "2026-12-18",
+   "location": "新北市(非原住民地區)",
+   "award_vendor": null,
+   "award_amount": null,
+   "official_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzI0MzM",
+   "bid_bond": {
+    "required": false,
+    "text": "否"
+   },
+   "perf_bond": {
+    "required": false,
+    "text": "否"
+   },
+   "payment_notes": [],
+   "perf_period": "自116年1月1日起至116年12月31日止",
+   "contract_template": "否",
+   "no_bonds": true,
+   "first_seen": "2026-12-18T16:35:51.783579+08:00",
+   "notice_history": [
+    {
+     "date": "20261218",
+     "type": "公開取得報價單或企劃書公告"
+    }
+   ],
+   "evidence": {
+    "award_method": "招標資料:決標方式=參考最有利標精神",
+    "bid_bond": "領投開標:是否須繳納押標金=否",
+    "budget": "採購資料:預算金額=850,540元",
+    "category": "採購資料:標的分類=勞務類849-其他電腦服務",
+    "contract_template": "其他:本案採購契約是否採用主管機關訂定之範本=否",
+    "deadline": "領投開標:截止投標=115/12/24 10:00",
+    "method": "招標資料:招標方式=公開取得報價單或企劃書",
+    "perf_bond": "領投開標:是否須繳納履約保證金=否",
+    "perf_period": "其他:履約期限=自116年1月1日起至116年12月31日止",
+    "procurement_type": "採購資料:財物採購性質=非屬財物之工程或勞務",
+    "publish_date": "招標資料:公告日=115/12/18",
+    "remote_hint": "其他:履約地點=新北市(非原住民地區)"
+   }
+  },
+  {
+   "key": "A.13.6.1|115C84",
+   "doc_id_hint": "pcc-115C84",
+   "unit_id": "A.13.6.1",
+   "job_number": "115C84",
+   "unit_name": "經濟部水利署北區水資源分署",
+   "title": "116年度北區水資源經營管理平台維護更新",
+   "school": false,
+   "matched_keywords": [
+    "平台"
+   ],
+   "status": "open",
+   "latest_type": "公開取得報價單或企劃書公告",
+   "stage": "tender",
+   "award_method": "參考最有利標精神",
+   "priority": true,
+   "priority_rank": 1,
+   "priority_bonus": 15,
+   "priority_labels": [
+    "公開取得+15"
+   ],
+   "priority_tier": {
+    "name": "公開取得",
+    "rank": 1,
+    "bonus": 15,
+    "note": "未達公告金額（150 萬以下）的中小型標案，最符合團隊規模"
+   },
+   "lowest_bid": false,
+   "budget": 1443698,
+   "deadline": "2026-12-30",
+   "category": "勞務類842-軟體執行服務",
+   "method": "公開取得報價單或企劃書",
+   "procurement_type": "非屬財物之工程或勞務",
+   "publish_date": "2026-12-18",
+   "location": "桃園市(非原住民地區)",
+   "award_vendor": null,
+   "award_amount": null,
+   "official_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzE4ODg",
+   "bid_bond": {
+    "required": false,
+    "text": "否"
+   },
+   "perf_bond": {
+    "required": false,
+    "text": "否"
+   },
+   "payment_notes": [],
+   "perf_period": "自決標日起至116年12月15日止",
+   "contract_template": "是",
+   "no_bonds": true,
+   "first_seen": "2026-12-18T16:35:51.783579+08:00",
+   "notice_history": [
+    {
+     "date": "20261218",
+     "type": "公開取得報價單或企劃書公告"
+    }
+   ],
+   "evidence": {
+    "award_method": "招標資料:決標方式=參考最有利標精神",
+    "bid_bond": "領投開標:是否須繳納押標金=否",
+    "budget": "採購資料:預算金額=1,443,698元",
+    "category": "採購資料:標的分類=勞務類842-軟體執行服務",
+    "contract_template": "其他:本案採購契約是否採用主管機關訂定之範本=是",
+    "deadline": "領投開標:截止投標=115/12/30 14:00",
+    "method": "招標資料:招標方式=公開取得報價單或企劃書",
+    "perf_bond": "領投開標:是否須繳納履約保證金=否",
+    "perf_period": "其他:履約期限=自決標日起至116年12月15日止",
+    "procurement_type": "採購資料:財物採購性質=非屬財物之工程或勞務",
+    "publish_date": "招標資料:公告日=115/12/18",
+    "remote_hint": "其他:履約地點=桃園市(非原住民地區)"
+   }
+  },
+  {
+   "key": "3.97.12|3428",
+   "doc_id_hint": "pcc-3428",
+   "unit_id": "3.97.12",
+   "job_number": "3428",
+   "unit_name": "高雄市政府社會局",
+   "title": "高雄市政府社會局委託辦理「116年高雄市公共托育機構線上報名系統維護暨功能增修案」資訊服務採購",
+   "school": false,
+   "matched_keywords": [
+    "系統維護",
+    "資訊服務",
+    "報名系統"
+   ],
+   "status": "open",
+   "latest_type": "公開取得報價單或企劃書公告",
+   "stage": "tender",
+   "award_method": "參考最有利標精神",
+   "priority": true,
+   "priority_rank": 1,
+   "priority_bonus": 15,
+   "priority_labels": [
+    "公開取得+15"
+   ],
+   "priority_tier": {
+    "name": "公開取得",
+    "rank": 1,
+    "bonus": 15,
+    "note": "未達公告金額（150 萬以下）的中小型標案，最符合團隊規模"
+   },
+   "lowest_bid": false,
+   "budget": 800000,
+   "deadline": "2026-12-22",
+   "category": "勞務類842-軟體執行服務",
+   "method": "公開取得報價單或企劃書",
+   "procurement_type": "非屬財物之工程或勞務",
+   "publish_date": "2026-12-18",
+   "location": "高雄市(非原住民地區)",
+   "award_vendor": null,
+   "award_amount": null,
+   "official_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzE4ODc",
+   "bid_bond": {
+    "required": false,
+    "text": "否"
+   },
+   "perf_bond": {
+    "required": false,
+    "text": "否"
+   },
+   "payment_notes": [],
+   "perf_period": "於決標日次日起至116年12月31日止",
+   "contract_template": "是",
+   "no_bonds": true,
+   "first_seen": "2026-12-18T16:35:51.783579+08:00",
+   "notice_history": [
+    {
+     "date": "20261218",
+     "type": "公開取得報價單或企劃書公告"
+    }
+   ],
+   "evidence": {
+    "award_method": "招標資料:決標方式=參考最有利標精神",
+    "bid_bond": "領投開標:是否須繳納押標金=否",
+    "budget": "採購資料:預算金額=800,000元",
+    "category": "採購資料:標的分類=勞務類842-軟體執行服務",
+    "contract_template": "其他:本案採購契約是否採用主管機關訂定之範本=是",
+    "deadline": "領投開標:截止投標=115/12/22 17:00",
+    "method": "招標資料:招標方式=公開取得報價單或企劃書",
+    "perf_bond": "領投開標:是否須繳納履約保證金=否",
+    "perf_period": "其他:履約期限=於決標日次日起至116年12月31日止",
+    "procurement_type": "採購資料:財物採購性質=非屬財物之工程或勞務",
+    "publish_date": "招標資料:公告日=115/12/18",
+    "remote_hint": "其他:履約地點=高雄市(非原住民地區)"
+   }
+  },
+  {
+   "key": "A.5.24|HJ16264P",
+   "doc_id_hint": "pcc-HJ16264P",
+   "unit_id": "A.5.24",
+   "job_number": "HJ16264P",
+   "unit_name": "國防醫學大學",
+   "title": "建置數位健康管理平台",
+   "school": true,
+   "matched_keywords": [
+    "平台"
+   ],
+   "status": "open",
+   "latest_type": "公開徵求廠商提供參考資料公告",
+   "stage": "rfi",
+   "award_method": null,
+   "priority": false,
+   "priority_rank": null,
+   "priority_bonus": 0,
+   "priority_labels": [],
+   "priority_tier": null,
+   "lowest_bid": false,
+   "budget": null,
+   "deadline": null,
+   "category": null,
+   "method": null,
+   "procurement_type": null,
+   "publish_date": null,
+   "location": null,
+   "award_vendor": null,
+   "award_amount": null,
+   "official_url": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261217&fn=PPW-1-70126436.xml",
+   "bid_bond": null,
+   "perf_bond": null,
+   "payment_notes": [],
+   "perf_period": null,
+   "contract_template": null,
+   "no_bonds": false,
+   "first_seen": "2026-12-17T16:41:45.428342+08:00",
+   "notice_history": [
+    {
+     "date": "20261217",
+     "type": "公開徵求廠商提供參考資料公告"
+    }
+   ],
+   "evidence": {}
+  },
+  {
+   "key": "3.13.50.42|RHD1503001",
+   "doc_id_hint": "pcc-RHD1503001",
+   "unit_id": "3.13.50.42",
+   "job_number": "RHD1503001",
+   "unit_name": "台灣中油股份有限公司液化石油氣事業部",
+   "title": "深澳文件掃描數位化作業案",
+   "school": false,
+   "matched_keywords": [
+    "數位化"
+   ],
+   "status": "open",
+   "latest_type": "公開徵求廠商提供參考資料公告",
+   "stage": "rfi",
+   "award_method": null,
+   "priority": false,
+   "priority_rank": null,
+   "priority_bonus": 0,
+   "priority_labels": [],
+   "priority_tier": null,
+   "lowest_bid": false,
+   "budget": null,
+   "deadline": null,
+   "category": null,
+   "method": null,
+   "procurement_type": null,
+   "publish_date": null,
+   "location": null,
+   "award_vendor": null,
+   "award_amount": null,
+   "official_url": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261217&fn=PPW-1-70126451.xml",
+   "bid_bond": null,
+   "perf_bond": null,
+   "payment_notes": [],
+   "perf_period": null,
+   "contract_template": null,
+   "no_bonds": false,
+   "first_seen": "2026-12-17T16:41:45.428342+08:00",
+   "notice_history": [
+    {
+     "date": "20261217",
+     "type": "公開徵求廠商提供參考資料公告"
+    }
+   ],
+   "evidence": {}
+  },
+  {
+   "key": "3.95.100.2|116C01",
+   "doc_id_hint": "pcc-116C01",
+   "unit_id": "3.95.100.2",
+   "job_number": "116C01",
+   "unit_name": "臺南市政府公務人力發展中心",
+   "title": "116年度培訓管理系統維護及新增功能委外服務案",
+   "school": false,
+   "matched_keywords": [
+    "系統維護",
+    "管理系統"
+   ],
+   "status": "open",
+   "latest_type": "公開徵求廠商提供參考資料公告",
+   "stage": "rfi",
+   "award_method": null,
+   "priority": false,
+   "priority_rank": null,
+   "priority_bonus": 0,
+   "priority_labels": [],
+   "priority_tier": null,
+   "lowest_bid": false,
+   "budget": null,
+   "deadline": null,
+   "category": null,
+   "method": null,
+   "procurement_type": null,
+   "publish_date": null,
+   "location": null,
+   "award_vendor": null,
+   "award_amount": null,
+   "official_url": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261217&fn=PPW-1-70126467.xml",
+   "bid_bond": null,
+   "perf_bond": null,
+   "payment_notes": [],
+   "perf_period": null,
+   "contract_template": null,
+   "no_bonds": false,
+   "first_seen": "2026-12-17T16:41:45.428342+08:00",
+   "notice_history": [
+    {
+     "date": "20261217",
+     "type": "公開徵求廠商提供參考資料公告"
+    }
+   ],
+   "evidence": {}
+  },
+  {
+   "key": "3.13.31.81|TPC-350-1151215-01",
+   "doc_id_hint": "pcc-TPC-350-1151215-01",
+   "unit_id": "3.13.31.81",
+   "job_number": "TPC-350-1151215-01",
+   "unit_name": "台灣電力股份有限公司第一核能發電廠",
+   "title": "核一廠緊急柴油機系統維護工作(機械部份)",
+   "school": false,
+   "matched_keywords": [
+    "系統維護"
+   ],
+   "status": "open",
+   "latest_type": "公開徵求廠商提供參考資料公告",
+   "stage": "rfi",
+   "award_method": null,
+   "priority": false,
+   "priority_rank": null,
+   "priority_bonus": 0,
+   "priority_labels": [],
+   "priority_tier": null,
+   "lowest_bid": false,
+   "budget": null,
+   "deadline": null,
+   "category": null,
+   "method": null,
+   "procurement_type": null,
+   "publish_date": null,
+   "location": null,
+   "award_vendor": null,
+   "award_amount": null,
+   "official_url": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261217&fn=PPW-1-70126544.xml",
+   "bid_bond": null,
+   "perf_bond": null,
+   "payment_notes": [],
+   "perf_period": null,
+   "contract_template": null,
+   "no_bonds": false,
+   "first_seen": "2026-12-17T16:41:45.428342+08:00",
+   "notice_history": [
+    {
+     "date": "20261217",
+     "type": "公開徵求廠商提供參考資料公告"
+    }
+   ],
+   "evidence": {}
+  },
+  {
+   "key": "3.13.31|TPC-014-1151216-01",
+   "doc_id_hint": "pcc-TPC-014-1151216-01",
+   "unit_id": "3.13.31",
+   "job_number": "TPC-014-1151216-01",
+   "unit_name": "台灣電力股份有限公司",
+   "title": "116年文物典藏管理系統維護案",
+   "school": false,
+   "matched_keywords": [
+    "系統維護",
+    "管理系統"
+   ],
+   "status": "open",
+   "latest_type": "公開徵求廠商提供參考資料公告",
+   "stage": "rfi",
+   "award_method": null,
+   "priority": false,
+   "priority_rank": null,
+   "priority_bonus": 0,
+   "priority_labels": [],
+   "priority_tier": null,
+   "lowest_bid": false,
+   "budget": null,
+   "deadline": null,
+   "category": null,
+   "method": null,
+   "procurement_type": null,
+   "publish_date": null,
+   "location": null,
+   "award_vendor": null,
+   "award_amount": null,
+   "official_url": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261217&fn=PPW-1-70126571.xml",
+   "bid_bond": null,
+   "perf_bond": null,
+   "payment_notes": [],
+   "perf_period": null,
+   "contract_template": null,
+   "no_bonds": false,
+   "first_seen": "2026-12-17T16:41:45.428342+08:00",
+   "notice_history": [
+    {
+     "date": "20261217",
+     "type": "公開徵求廠商提供參考資料公告"
+    }
+   ],
+   "evidence": {}
+  },
+  {
+   "key": "A.15.1.11|116001006",
+   "doc_id_hint": "pcc-116001006",
+   "unit_id": "A.15.1.11",
+   "job_number": "116001006",
+   "unit_name": "交通部觀光署雲嘉南濱海國家風景區管理處",
+   "title": "116年度資訊機房環控系統維護案",
+   "school": false,
+   "matched_keywords": [
+    "系統維護"
+   ],
+   "status": "open",
+   "latest_type": "公開取得報價單或企劃書公告",
+   "stage": "tender",
+   "award_method": "參考最有利標精神",
+   "priority": true,
+   "priority_rank": 1,
+   "priority_bonus": 15,
+   "priority_labels": [
+    "公開取得+15"
+   ],
+   "priority_tier": {
+    "name": "公開取得",
+    "rank": 1,
+    "bonus": 15,
+    "note": "未達公告金額（150 萬以下）的中小型標案，最符合團隊規模"
+   },
+   "lowest_bid": false,
+   "budget": 987000,
+   "deadline": "2026-12-21",
+   "category": "勞務類886-附帶於金屬產品、機械及設備維修之服務",
+   "method": "公開取得報價單或企劃書",
+   "procurement_type": "非屬財物之工程或勞務",
+   "publish_date": "2026-12-17",
+   "location": "臺南市(非原住民地區)",
+   "award_vendor": null,
+   "award_amount": null,
+   "official_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0Mjg3OTI",
+   "bid_bond": {
+    "required": false,
+    "text": "否"
+   },
+   "perf_bond": {
+    "required": false,
+    "text": "否"
+   },
+   "payment_notes": [
+    "(三)本案契約價金如未獲立法院審議通過，得依政府採購法第64條之規定，終止或解除部分或全部契約，並補償廠商因此所生之損失"
+   ],
+   "perf_period": "自116年1月1日起至116年12月1日止",
+   "contract_template": "是",
+   "no_bonds": true,
+   "first_seen": "2026-12-17T16:41:45.428342+08:00",
+   "notice_history": [
+    {
+     "date": "20261217",
+     "type": "公開取得報價單或企劃書公告"
+    }
+   ],
+   "evidence": {
+    "award_method": "招標資料:決標方式=參考最有利標精神",
+    "bid_bond": "領投開標:是否須繳納押標金=否",
+    "budget": "採購資料:預算金額=987,000元",
+    "category": "採購資料:標的分類=勞務類886-附帶於金屬產品、機械及設備維修之服務",
+    "contract_template": "其他:本案採購契約是否採用主管機關訂定之範本=是",
+    "deadline": "領投開標:截止投標=115/12/21 17:00",
+    "method": "招標資料:招標方式=公開取得報價單或企劃書",
+    "payment_notes": "其他:附加說明 等文字欄位",
+    "perf_bond": "領投開標:是否須繳納履約保證金=否",
+    "perf_period": "其他:履約期限=自116年1月1日起至116年12月1日止",
+    "procurement_type": "採購資料:財物採購性質=非屬財物之工程或勞務",
+    "publish_date": "招標資料:公告日=115/12/17",
+    "remote_hint": "其他:履約地點=臺南市(非原住民地區)"
+   }
+  },
+  {
+   "key": "3.76.53.63|1151217-01",
+   "doc_id_hint": "pcc-1151217-01",
+   "unit_id": "3.76.53.63",
+   "job_number": "1151217-01",
+   "unit_name": "屏東縣內埔鄉公所",
+   "title": "116年內埔鄉各村廣播器系統維護勞務採購案(開口契約)",
+   "school": false,
+   "matched_keywords": [
+    "系統維護"
+   ],
+   "status": "open",
+   "latest_type": "公開取得報價單或企劃書公告",
+   "stage": "tender",
+   "award_method": "最低標",
+   "priority": true,
+   "priority_rank": 1,
+   "priority_bonus": 25,
+   "priority_labels": [
+    "公開取得+15",
+    "最低標+10"
+   ],
+   "priority_tier": {
+    "name": "公開取得",
+    "rank": 1,
+    "bonus": 15,
+    "note": "未達公告金額（150 萬以下）的中小型標案，最符合團隊規模"
+   },
+   "lowest_bid": true,
+   "budget": 1360000,
+   "deadline": "2026-12-23",
+   "category": "勞務類886-附帶於金屬產品、機械及設備維修之服務",
+   "method": "公開取得報價單或企劃書",
+   "procurement_type": "非屬財物之工程或勞務",
+   "publish_date": "2026-12-17",
+   "location": "屏東縣(非原住民地區)",
+   "award_vendor": null,
+   "award_amount": null,
+   "official_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0Mjk3MjM",
+   "bid_bond": {
+    "amount": 50000,
+    "amount_text": "新臺幣5萬元整",
+    "required": true,
+    "text": "是，尚未提供廠商線上繳納押標金"
+   },
+   "perf_bond": {
+    "required": true,
+    "text": "是"
+   },
+   "payment_notes": [
+    "五.本案因屬開口契約,採購金額為契約金額,實際履約數量依實做或實際供應數量給付. 六.如開標是日投標廠商未達三家時，將依中央機關未達公告金額採購辦法第三條規定當場改採限制性招標，不另辦理公告"
+   ],
+   "perf_period": "116年1月1日起至116年12月31日止或履約上限金額用罄為止",
+   "contract_template": "是",
+   "no_bonds": false,
+   "first_seen": "2026-12-17T16:41:45.428342+08:00",
+   "notice_history": [
+    {
+     "date": "20261217",
+     "type": "公開取得報價單或企劃書公告"
+    }
+   ],
+   "evidence": {
+    "award_method": "招標資料:決標方式=最低標",
+    "bid_bond": "領投開標:是否須繳納押標金=是，尚未提供廠商線上繳納押標金；領投開標:是否須繳納押標金:押標金額度=新臺幣5萬元整",
+    "budget": "採購資料:預算金額=1,360,000元",
+    "category": "採購資料:標的分類=勞務類886-附帶於金屬產品、機械及設備維修之服務",
+    "contract_template": "其他:本案採購契約是否採用主管機關訂定之範本=是",
+    "deadline": "領投開標:截止投標=115/12/23 17:00",
+    "method": "招標資料:招標方式=公開取得報價單或企劃書",
+    "payment_notes": "其他:附加說明 等文字欄位",
+    "perf_bond": "領投開標:是否須繳納履約保證金=是",
+    "perf_period": "其他:履約期限=116年1月1日起至116年12月31日止或履約上限金額用罄為止",
+    "procurement_type": "採購資料:財物採購性質=非屬財物之工程或勞務",
+    "publish_date": "招標資料:公告日=115/12/17",
+    "remote_hint": "其他:履約地點=屏東縣(非原住民地區)"
+   }
+  },
+  {
+   "key": "A.21.100.1|1151217",
+   "doc_id_hint": "pcc-1151217",
+   "unit_id": "A.21.100.1",
+   "job_number": "1151217",
+   "unit_name": "衛生福利部北區老人之家",
+   "title": "116年照護管理系統資訊服務",
+   "school": false,
+   "matched_keywords": [
+    "管理系統",
+    "資訊服務"
+   ],
+   "status": "open",
+   "latest_type": "公開取得報價單或企劃書公告",
+   "stage": "tender",
+   "award_method": "參考最有利標精神",
+   "priority": true,
+   "priority_rank": 1,
+   "priority_bonus": 15,
+   "priority_labels": [
+    "公開取得+15"
+   ],
+   "priority_tier": {
+    "name": "公開取得",
+    "rank": 1,
+    "bonus": 15,
+    "note": "未達公告金額（150 萬以下）的中小型標案，最符合團隊規模"
+   },
+   "lowest_bid": false,
+   "budget": 300000,
+   "deadline": "2026-12-23",
+   "category": "勞務類842-軟體執行服務",
+   "method": "公開取得報價單或企劃書",
+   "procurement_type": "非屬財物之工程或勞務",
+   "publish_date": "2026-12-17",
+   "location": "新北市(非原住民地區)",
+   "award_vendor": null,
+   "award_amount": null,
+   "official_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0Mjk5NTI",
+   "bid_bond": {
+    "required": false,
+    "text": "否"
+   },
+   "perf_bond": {
+    "required": false,
+    "text": "否"
+   },
+   "payment_notes": [
+    "本案保留後續擴充1年，金額上限30萬元(得標廠商如履約情況良好，得書面通知依原契約條件及價金續約1年)"
+   ],
+   "perf_period": "廠商應於116年1月1日起至116年12月31日止之期間內履行採購標的之供應。",
+   "contract_template": "是",
+   "no_bonds": true,
+   "first_seen": "2026-12-17T16:41:45.428342+08:00",
+   "notice_history": [
+    {
+     "date": "20261217",
+     "type": "公開取得報價單或企劃書公告"
+    }
+   ],
+   "evidence": {
+    "award_method": "招標資料:決標方式=參考最有利標精神",
+    "bid_bond": "領投開標:是否須繳納押標金=否",
+    "budget": "採購資料:預算金額=300,000元",
+    "category": "採購資料:標的分類=勞務類842-軟體執行服務",
+    "contract_template": "其他:本案採購契約是否採用主管機關訂定之範本=是",
+    "deadline": "領投開標:截止投標=115/12/23 17:00",
+    "method": "招標資料:招標方式=公開取得報價單或企劃書",
+    "payment_notes": "其他:附加說明 等文字欄位",
+    "perf_bond": "領投開標:是否須繳納履約保證金=否",
+    "perf_period": "其他:履約期限=廠商應於116年1月1日起至116年12月31日止之期間內履行採購標的之供應。",
+    "procurement_type": "採購資料:財物採購性質=非屬財物之工程或勞務",
+    "publish_date": "招標資料:公告日=115/12/17",
+    "remote_hint": "其他:履約地點=新北市(非原住民地區)"
+   }
+  },
+  {
+   "key": "3.80.46|1151125-1",
+   "doc_id_hint": "pcc-1151125-1",
+   "unit_id": "3.80.46",
+   "job_number": "1151125-1",
+   "unit_name": "桃園市政府智慧城鄉發展委員會",
+   "title": "116年桃園市政資料庫查詢系統維運案",
+   "school": false,
+   "matched_keywords": [
+    "資料庫",
+    "系統維運"
+   ],
+   "status": "open",
+   "latest_type": "公開取得報價單或企劃書公告",
+   "stage": "tender",
+   "award_method": "參考最有利標精神",
+   "priority": true,
+   "priority_rank": 1,
+   "priority_bonus": 15,
+   "priority_labels": [
+    "公開取得+15"
+   ],
+   "priority_tier": {
+    "name": "公開取得",
+    "rank": 1,
+    "bonus": 15,
+    "note": "未達公告金額（150 萬以下）的中小型標案，最符合團隊規模"
+   },
+   "lowest_bid": false,
+   "budget": 1370000,
+   "deadline": "2026-12-29",
+   "category": "勞務類842-軟體執行服務",
+   "method": "公開取得報價單或企劃書",
+   "procurement_type": "非屬財物之工程或勞務",
+   "publish_date": "2026-12-17",
+   "location": "桃園市(非原住民地區)",
+   "award_vendor": null,
+   "award_amount": null,
+   "official_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0Mjk5NzA",
+   "bid_bond": {
+    "required": false,
+    "text": "否"
+   },
+   "perf_bond": {
+    "required": false,
+    "text": "否"
+   },
+   "payment_notes": [],
+   "perf_period": "決標翌日起至117年1月10日(維運服務至116年12月31日止)",
+   "contract_template": "是",
+   "no_bonds": true,
+   "first_seen": "2026-12-17T16:41:45.428342+08:00",
+   "notice_history": [
+    {
+     "date": "20261217",
+     "type": "公開取得報價單或企劃書公告"
+    }
+   ],
+   "evidence": {
+    "award_method": "招標資料:決標方式=參考最有利標精神",
+    "bid_bond": "領投開標:是否須繳納押標金=否",
+    "budget": "採購資料:預算金額=1,370,000元",
+    "category": "採購資料:標的分類=勞務類842-軟體執行服務",
+    "contract_template": "其他:本案採購契約是否採用主管機關訂定之範本=是",
+    "deadline": "領投開標:截止投標=115/12/29 17:00",
+    "method": "招標資料:招標方式=公開取得報價單或企劃書",
+    "perf_bond": "領投開標:是否須繳納履約保證金=否",
+    "perf_period": "其他:履約期限=決標翌日起至117年1月10日(維運服務至116年12月31日止)",
+    "procurement_type": "採購資料:財物採購性質=非屬財物之工程或勞務",
+    "publish_date": "招標資料:公告日=115/12/17",
+    "remote_hint": "其他:履約地點=桃園市(非原住民地區)"
+   }
+  },
+  {
+   "key": "3.79.71|DOCMS11609",
+   "doc_id_hint": "pcc-DOCMS11609",
+   "unit_id": "3.79.71",
+   "job_number": "DOCMS11609",
+   "unit_name": "臺北市政府兵役局",
+   "title": "116年度「徵兵處理流程進度查詢系統維護契約案",
+   "school": false,
+   "matched_keywords": [
+    "系統維護"
+   ],
+   "status": "open",
+   "latest_type": "公開取得報價單或企劃書公告",
+   "stage": "tender",
+   "award_method": "參考最有利標精神",
+   "priority": true,
+   "priority_rank": 1,
+   "priority_bonus": 15,
+   "priority_labels": [
+    "公開取得+15"
+   ],
+   "priority_tier": {
+    "name": "公開取得",
+    "rank": 1,
+    "bonus": 15,
+    "note": "未達公告金額（150 萬以下）的中小型標案，最符合團隊規模"
+   },
+   "lowest_bid": false,
+   "budget": 233760,
+   "deadline": "2026-12-23",
+   "category": "勞務類842-軟體執行服務",
+   "method": "公開取得報價單或企劃書",
+   "procurement_type": "非屬財物之工程或勞務",
+   "publish_date": "2026-12-17",
+   "location": "臺北市(非原住民地區)",
+   "award_vendor": null,
+   "award_amount": null,
+   "official_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzA1NTM",
+   "bid_bond": {
+    "required": false,
+    "text": "否"
+   },
+   "perf_bond": {
+    "required": false,
+    "text": "否"
+   },
+   "payment_notes": [],
+   "perf_period": "116年1月1日起至116年12月31日",
+   "contract_template": "是",
+   "no_bonds": true,
+   "first_seen": "2026-12-17T16:41:45.428342+08:00",
+   "notice_history": [
+    {
+     "date": "20261217",
+     "type": "公開取得報價單或企劃書公告"
+    }
+   ],
+   "evidence": {
+    "award_method": "招標資料:決標方式=參考最有利標精神",
+    "bid_bond": "領投開標:是否須繳納押標金=否",
+    "budget": "採購資料:預算金額=233,760元",
+    "category": "採購資料:標的分類=勞務類842-軟體執行服務",
+    "contract_template": "其他:本案採購契約是否採用主管機關訂定之範本=是",
+    "deadline": "領投開標:截止投標=115/12/23 17:00",
+    "method": "招標資料:招標方式=公開取得報價單或企劃書",
+    "perf_bond": "領投開標:是否須繳納履約保證金=否",
+    "perf_period": "其他:履約期限=116年1月1日起至116年12月31日",
+    "procurement_type": "採購資料:財物採購性質=非屬財物之工程或勞務",
+    "publish_date": "招標資料:公告日=115/12/17",
+    "remote_hint": "其他:履約地點=臺北市(非原住民地區)"
+   }
+  },
+  {
+   "key": "A.5.7|HA16010P018",
+   "doc_id_hint": "pcc-HA16010P018",
+   "unit_id": "A.5.7",
+   "job_number": "HA16010P018",
+   "unit_name": "國防部全民防衛動員署",
+   "title": "116年國軍退離職人員管制系統維護暨功能精進",
+   "school": false,
+   "matched_keywords": [
+    "系統維護"
+   ],
+   "status": "open",
+   "latest_type": "公開取得報價單或企劃書公告",
+   "stage": "tender",
+   "award_method": "參考最有利標精神",
+   "priority": true,
+   "priority_rank": 1,
+   "priority_bonus": 15,
+   "priority_labels": [
+    "公開取得+15"
+   ],
+   "priority_tier": {
+    "name": "公開取得",
+    "rank": 1,
+    "bonus": 15,
+    "note": "未達公告金額（150 萬以下）的中小型標案，最符合團隊規模"
+   },
+   "lowest_bid": false,
+   "budget": 945000,
+   "deadline": "2026-12-23",
+   "category": "勞務類842-軟體執行服務",
+   "method": "公開取得報價單或企劃書",
+   "procurement_type": "非屬財物之工程或勞務",
+   "publish_date": "2026-12-17",
+   "location": "臺北市(非原住民地區)",
+   "award_vendor": null,
+   "award_amount": null,
+   "official_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzA1Njg",
+   "bid_bond": {
+    "required": false,
+    "text": "否"
+   },
+   "perf_bond": {
+    "required": true,
+    "text": "是"
+   },
+   "payment_notes": [
+    "10.本案採固定價格給付廠商無需報價"
+   ],
+   "perf_period": "116年1月1日起至116年12月31日止",
+   "contract_template": "是",
+   "no_bonds": false,
+   "first_seen": "2026-12-17T16:41:45.428342+08:00",
+   "notice_history": [
+    {
+     "date": "20261217",
+     "type": "公開取得報價單或企劃書公告"
+    }
+   ],
+   "evidence": {
+    "award_method": "招標資料:決標方式=參考最有利標精神",
+    "bid_bond": "領投開標:是否須繳納押標金=否",
+    "budget": "採購資料:預算金額=945,000元",
+    "category": "採購資料:標的分類=勞務類842-軟體執行服務",
+    "contract_template": "其他:本案採購契約是否採用主管機關訂定之範本=是",
+    "deadline": "領投開標:截止投標=115/12/23 08:30",
+    "method": "招標資料:招標方式=公開取得報價單或企劃書",
+    "payment_notes": "其他:附加說明 等文字欄位",
+    "perf_bond": "領投開標:是否須繳納履約保證金=是",
+    "perf_period": "其他:履約期限=116年1月1日起至116年12月31日止",
+    "procurement_type": "採購資料:財物採購性質=非屬財物之工程或勞務",
+    "publish_date": "招標資料:公告日=115/12/17",
+    "remote_hint": "其他:履約地點=臺北市(非原住民地區)"
+   }
+  },
+  {
+   "key": "3.10.90.41|CUTE115T15",
+   "doc_id_hint": "pcc-CUTE115T15",
+   "unit_id": "3.10.90.41",
+   "job_number": "CUTE115T15",
+   "unit_name": "中國科技大學",
+   "title": "無線網路暨AI場域安全監控系統建置",
+   "school": true,
+   "matched_keywords": [
+    "AI",
+    "系統建置"
+   ],
+   "status": "open",
+   "latest_type": "公開取得報價單或企劃書公告",
+   "stage": "tender",
+   "award_method": "最低標",
+   "priority": true,
+   "priority_rank": 1,
+   "priority_bonus": 25,
+   "priority_labels": [
+    "公開取得+15",
+    "最低標+10"
+   ],
+   "priority_tier": {
+    "name": "公開取得",
+    "rank": 1,
+    "bonus": 15,
+    "note": "未達公告金額（150 萬以下）的中小型標案，最符合團隊規模"
+   },
+   "lowest_bid": true,
+   "budget": 556600,
+   "deadline": "2026-12-21",
+   "category": "財物類452-計算機及其零件與配件",
+   "method": "公開取得報價單或企劃書",
+   "procurement_type": "買受,定製",
+   "publish_date": "2026-12-17",
+   "location": "臺北市(非原住民地區)",
+   "award_vendor": null,
+   "award_amount": null,
+   "official_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzA1MzU",
+   "bid_bond": {
+    "amount": 27830,
+    "amount_text": "27,830元",
+    "required": true,
+    "text": "是，尚未提供廠商線上繳納押標金"
+   },
+   "perf_bond": null,
+   "payment_notes": [],
+   "perf_period": "116/2/26",
+   "contract_template": "是",
+   "no_bonds": false,
+   "first_seen": "2026-12-17T03:01:02.529417+08:00",
+   "notice_history": [
+    {
+     "date": "20261217",
+     "type": "公開取得報價單或企劃書公告"
+    }
+   ],
+   "evidence": {
+    "award_method": "招標資料:決標方式=最低標",
+    "bid_bond": "領投開標:是否須繳納押標金=是，尚未提供廠商線上繳納押標金；領投開標:是否須繳納押標金:押標金額度=27,830元",
+    "budget": "採購資料:預算金額=556,600元",
+    "category": "採購資料:標的分類=財物類452-計算機及其零件與配件",
+    "contract_template": "其他:本案採購契約是否採用主管機關訂定之範本=是",
+    "deadline": "領投開標:截止投標=115/12/21 17:00",
+    "method": "招標資料:招標方式=公開取得報價單或企劃書",
+    "perf_period": "其他:履約期限=116/2/26",
+    "procurement_type": "採購資料:財物採購性質=買受,定製",
+    "publish_date": "招標資料:公告日=115/12/17",
+    "remote_hint": "其他:履約地點=臺北市(非原住民地區)"
+   }
+  },
+  {
+   "key": "A.21.2|116TFDA-FS-102",
+   "doc_id_hint": "pcc-116TFDA-FS-102",
+   "unit_id": "A.21.2",
+   "job_number": "116TFDA-FS-102",
+   "unit_name": "衛生福利部食品藥物管理署",
+   "title": "116年度「食品法規彙編查詢系統、食品諮議會線上審查平台」維運案",
+   "school": false,
+   "matched_keywords": [
+    "平台"
+   ],
+   "status": "open",
+   "latest_type": "公開取得報價單或企劃書公告",
+   "stage": "tender",
+   "award_method": "參考最有利標精神",
+   "priority": true,
+   "priority_rank": 1,
+   "priority_bonus": 15,
+   "priority_labels": [
+    "公開取得+15"
+   ],
+   "priority_tier": {
+    "name": "公開取得",
+    "rank": 1,
+    "bonus": 15,
+    "note": "未達公告金額（150 萬以下）的中小型標案，最符合團隊規模"
+   },
+   "lowest_bid": false,
+   "budget": 830000,
+   "deadline": "2027-01-04",
+   "category": "勞務類842-軟體執行服務",
+   "method": "公開取得報價單或企劃書",
+   "procurement_type": "非屬財物之工程或勞務",
+   "publish_date": "2026-12-17",
+   "location": "臺北市(非原住民地區)",
+   "award_vendor": null,
+   "award_amount": null,
+   "official_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzA1NTg",
+   "bid_bond": {
+    "required": false,
+    "text": "否"
+   },
+   "perf_bond": {
+    "required": true,
+    "text": "是"
+   },
+   "payment_notes": [],
+   "perf_period": "自決標日起（如於115年決標，則履約期限自116年1月1日起）至116年12月31日以前完成履行採購標的之供應",
+   "contract_template": "是",
+   "no_bonds": false,
+   "first_seen": "2026-12-17T03:01:02.529417+08:00",
+   "notice_history": [
+    {
+     "date": "20261217",
+     "type": "公開取得報價單或企劃書公告"
+    }
+   ],
+   "evidence": {
+    "award_method": "招標資料:決標方式=參考最有利標精神",
+    "bid_bond": "領投開標:是否須繳納押標金=否",
+    "budget": "採購資料:預算金額=830,000元",
+    "category": "採購資料:標的分類=勞務類842-軟體執行服務",
+    "contract_template": "其他:本案採購契約是否採用主管機關訂定之範本=是",
+    "deadline": "領投開標:截止投標=116/01/04 17:00",
+    "method": "招標資料:招標方式=公開取得報價單或企劃書",
+    "perf_bond": "領投開標:是否須繳納履約保證金=是",
+    "perf_period": "其他:履約期限=自決標日起（如於115年決標，則履約期限自116年1月1日起）至116年12月31日以前完成履行採購標的之供應",
+    "procurement_type": "採購資料:財物採購性質=非屬財物之工程或勞務",
+    "publish_date": "招標資料:公告日=115/12/17",
+    "remote_hint": "其他:履約地點=臺北市(非原住民地區)"
+   }
+  },
+  {
+   "key": "A.21.2|116TFDA-FS-307",
+   "doc_id_hint": "pcc-116TFDA-FS-307",
+   "unit_id": "A.21.2",
+   "job_number": "116TFDA-FS-307",
+   "unit_name": "衛生福利部食品藥物管理署",
+   "title": "116年度「食品查驗登記管理系統維運及擴充」委託辦理計畫",
+   "school": false,
+   "matched_keywords": [
+    "系統維運",
+    "管理系統"
+   ],
+   "status": "open",
+   "latest_type": "公開取得報價單或企劃書公告",
+   "stage": "tender",
+   "award_method": "參考最有利標精神",
+   "priority": true,
+   "priority_rank": 1,
+   "priority_bonus": 15,
+   "priority_labels": [
+    "公開取得+15"
+   ],
+   "priority_tier": {
+    "name": "公開取得",
+    "rank": 1,
+    "bonus": 15,
+    "note": "未達公告金額（150 萬以下）的中小型標案，最符合團隊規模"
+   },
+   "lowest_bid": false,
+   "budget": 935000,
+   "deadline": "2027-01-04",
+   "category": "勞務類842-軟體執行服務",
+   "method": "公開取得報價單或企劃書",
+   "procurement_type": "非屬財物之工程或勞務",
+   "publish_date": "2026-12-17",
+   "location": "臺北市(非原住民地區)",
+   "award_vendor": null,
+   "award_amount": null,
+   "official_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzA1NDg",
+   "bid_bond": {
+    "required": false,
+    "text": "否"
+   },
+   "perf_bond": {
+    "required": true,
+    "text": "是"
+   },
+   "payment_notes": [],
+   "perf_period": "自決標日起（如於115年決標，則履約期限自116年1月1日起）至116年12月31日止",
+   "contract_template": "是",
+   "no_bonds": false,
+   "first_seen": "2026-12-17T03:01:02.529417+08:00",
+   "notice_history": [
+    {
+     "date": "20261217",
+     "type": "公開取得報價單或企劃書公告"
+    }
+   ],
+   "evidence": {
+    "award_method": "招標資料:決標方式=參考最有利標精神",
+    "bid_bond": "領投開標:是否須繳納押標金=否",
+    "budget": "採購資料:預算金額=935,000元",
+    "category": "採購資料:標的分類=勞務類842-軟體執行服務",
+    "contract_template": "其他:本案採購契約是否採用主管機關訂定之範本=是",
+    "deadline": "領投開標:截止投標=116/01/04 17:00",
+    "method": "招標資料:招標方式=公開取得報價單或企劃書",
+    "perf_bond": "領投開標:是否須繳納履約保證金=是",
+    "perf_period": "其他:履約期限=自決標日起（如於115年決標，則履約期限自116年1月1日起）至116年12月31日止",
+    "procurement_type": "採購資料:財物採購性質=非屬財物之工程或勞務",
+    "publish_date": "招標資料:公告日=115/12/17",
+    "remote_hint": "其他:履約地點=臺北市(非原住民地區)"
+   }
+  },
+  {
+   "key": "3.9.6|11527",
+   "doc_id_hint": "pcc-11527",
+   "unit_id": "3.9.6",
+   "job_number": "11527",
+   "unit_name": "國立臺灣藝術教育館",
+   "title": "「116年度臺灣藝術教育網暨全球資訊網系統維護」採購案",
+   "school": false,
+   "matched_keywords": [
+    "系統維護"
+   ],
+   "status": "open",
+   "latest_type": "公開取得報價單或企劃書公告",
+   "stage": "tender",
+   "award_method": "參考最有利標精神",
+   "priority": true,
+   "priority_rank": 1,
+   "priority_bonus": 15,
+   "priority_labels": [
+    "公開取得+15"
+   ],
+   "priority_tier": {
+    "name": "公開取得",
+    "rank": 1,
+    "bonus": 15,
+    "note": "未達公告金額（150 萬以下）的中小型標案，最符合團隊規模"
+   },
+   "lowest_bid": false,
+   "budget": 1480000,
+   "deadline": "2026-12-23",
+   "category": "勞務類842-軟體執行服務",
+   "method": "公開取得報價單或企劃書",
+   "procurement_type": "非屬財物之工程或勞務",
+   "publish_date": "2026-12-17",
+   "location": "臺北市(非原住民地區)",
+   "award_vendor": null,
+   "award_amount": null,
+   "official_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjkwOTg",
+   "bid_bond": {
+    "required": false,
+    "text": "否"
+   },
+   "perf_bond": {
+    "required": false,
+    "text": "否"
+   },
+   "payment_notes": [],
+   "perf_period": "自決標日起至116年12月31日止",
+   "contract_template": "是",
+   "no_bonds": true,
+   "first_seen": "2026-12-17T03:01:02.529417+08:00",
+   "notice_history": [
+    {
+     "date": "20261217",
+     "type": "公開取得報價單或企劃書公告"
+    }
+   ],
+   "evidence": {
+    "award_method": "招標資料:決標方式=參考最有利標精神",
+    "bid_bond": "領投開標:是否須繳納押標金=否",
+    "budget": "採購資料:預算金額=1,480,000元",
+    "category": "採購資料:標的分類=勞務類842-軟體執行服務",
+    "contract_template": "其他:本案採購契約是否採用主管機關訂定之範本=是",
+    "deadline": "領投開標:截止投標=115/12/23 17:30",
+    "method": "招標資料:招標方式=公開取得報價單或企劃書",
+    "perf_bond": "領投開標:是否須繳納履約保證金=否",
+    "perf_period": "其他:履約期限=自決標日起至116年12月31日止",
+    "procurement_type": "採購資料:財物採購性質=非屬財物之工程或勞務",
+    "publish_date": "招標資料:公告日=115/12/17",
+    "remote_hint": "其他:履約地點=臺北市(非原住民地區)"
+   }
+  },
+  {
+   "key": "3.76.42.3.6|115-12-11",
+   "doc_id_hint": "pcc-115-12-11",
+   "unit_id": "3.76.42.3.6",
+   "job_number": "115-12-11",
+   "unit_name": "宜蘭縣政府環境保護局",
+   "title": "116年度宜蘭縣污染源管理地理資訊系統維護計畫",
+   "school": false,
+   "matched_keywords": [
+    "系統維護",
+    "資訊系統"
+   ],
+   "status": "open",
+   "latest_type": "公開取得報價單或企劃書公告",
+   "stage": "tender",
+   "award_method": "參考最有利標精神",
+   "priority": true,
+   "priority_rank": 1,
+   "priority_bonus": 15,
+   "priority_labels": [
+    "公開取得+15"
+   ],
+   "priority_tier": {
+    "name": "公開取得",
+    "rank": 1,
+    "bonus": 15,
+    "note": "未達公告金額（150 萬以下）的中小型標案，最符合團隊規模"
+   },
+   "lowest_bid": false,
+   "budget": 700000,
+   "deadline": "2026-12-21",
+   "category": "勞務類842-軟體執行服務",
+   "method": "公開取得報價單或企劃書",
+   "procurement_type": "非屬財物之工程或勞務",
+   "publish_date": "2026-12-17",
+   "location": "宜蘭縣(非原住民地區)",
+   "award_vendor": null,
+   "award_amount": null,
+   "official_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0Mjk2NzI",
+   "bid_bond": {
+    "required": false,
+    "text": "否"
+   },
+   "perf_bond": {
+    "required": false,
+    "text": "否"
+   },
+   "payment_notes": [],
+   "perf_period": "自116年1月1日起(如決標日逾116年1月1日，則自決標日起算)至 116年12月31日止。",
+   "contract_template": "是",
+   "no_bonds": true,
+   "first_seen": "2026-12-17T03:01:02.529417+08:00",
+   "notice_history": [
+    {
+     "date": "20261217",
+     "type": "公開取得報價單或企劃書公告"
+    }
+   ],
+   "evidence": {
+    "award_method": "招標資料:決標方式=參考最有利標精神",
+    "bid_bond": "領投開標:是否須繳納押標金=否",
+    "budget": "採購資料:預算金額=700,000元",
+    "category": "採購資料:標的分類=勞務類842-軟體執行服務",
+    "contract_template": "其他:本案採購契約是否採用主管機關訂定之範本=是",
+    "deadline": "領投開標:截止投標=115/12/21 17:00",
+    "method": "招標資料:招標方式=公開取得報價單或企劃書",
+    "perf_bond": "領投開標:是否須繳納履約保證金=否",
+    "perf_period": "其他:履約期限=自116年1月1日起(如決標日逾116年1月1日，則自決標日起算)至 116年12月31日止。",
+    "procurement_type": "採購資料:財物採購性質=非屬財物之工程或勞務",
+    "publish_date": "招標資料:公告日=115/12/17",
+    "remote_hint": "其他:履約地點=宜蘭縣(非原住民地區)"
+   }
+  },
+  {
+   "key": "3.79.55|FL116029",
+   "doc_id_hint": "pcc-FL116029",
+   "unit_id": "3.79.55",
+   "job_number": "FL116029",
+   "unit_name": "臺北翡翠水庫管理局",
+   "title": "翡翠水庫資訊安全管理系統(ISMS)制度維護",
+   "school": false,
+   "matched_keywords": [
+    "管理系統"
+   ],
+   "status": "open",
+   "latest_type": "公開取得報價單或企劃書公告",
+   "stage": "tender",
+   "award_method": "參考最有利標精神",
+   "priority": true,
+   "priority_rank": 1,
+   "priority_bonus": 15,
+   "priority_labels": [
+    "公開取得+15"
+   ],
+   "priority_tier": {
+    "name": "公開取得",
+    "rank": 1,
+    "bonus": 15,
+    "note": "未達公告金額（150 萬以下）的中小型標案，最符合團隊規模"
+   },
+   "lowest_bid": false,
+   "budget": 750000,
+   "deadline": "2026-12-23",
+   "category": "勞務類842-軟體執行服務",
+   "method": "公開取得報價單或企劃書",
+   "procurement_type": "非屬財物之工程或勞務",
+   "publish_date": "2026-12-17",
+   "location": "新北市(非原住民地區)",
+   "award_vendor": null,
+   "award_amount": null,
+   "official_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjkyODI",
+   "bid_bond": {
+    "required": false,
+    "text": "否"
+   },
+   "perf_bond": {
+    "required": false,
+    "text": "否"
+   },
+   "payment_notes": [
+    "1.本案預算金額為75萬元整，採固定費用方式給付，詳契約及投標須知"
+   ],
+   "perf_period": "廠商應於決標次日起至116年12月15日內完成履行採購標的之供應。",
+   "contract_template": "是",
+   "no_bonds": true,
+   "first_seen": "2026-12-17T03:01:02.529417+08:00",
+   "notice_history": [
+    {
+     "date": "20261217",
+     "type": "公開取得報價單或企劃書公告"
+    }
+   ],
+   "evidence": {
+    "award_method": "招標資料:決標方式=參考最有利標精神",
+    "bid_bond": "領投開標:是否須繳納押標金=否",
+    "budget": "採購資料:預算金額=750,000元",
+    "category": "採購資料:標的分類=勞務類842-軟體執行服務",
+    "contract_template": "其他:本案採購契約是否採用主管機關訂定之範本=是",
+    "deadline": "領投開標:截止投標=115/12/23 17:00",
+    "method": "招標資料:招標方式=公開取得報價單或企劃書",
+    "payment_notes": "其他:附加說明 等文字欄位",
+    "perf_bond": "領投開標:是否須繳納履約保證金=否",
+    "perf_period": "其他:履約期限=廠商應於決標次日起至116年12月15日內完成履行採購標的之供應。",
+    "procurement_type": "採購資料:財物採購性質=非屬財物之工程或勞務",
+    "publish_date": "招標資料:公告日=115/12/17",
+    "remote_hint": "其他:履約地點=新北市(非原住民地區)"
+   }
+  },
+  {
+   "key": "3.76.44.3.4|H115-35",
+   "doc_id_hint": "pcc-H115-35",
+   "unit_id": "3.76.44.3.4",
+   "job_number": "H115-35",
+   "unit_name": "新竹縣政府衛生局",
+   "title": "「116年度網站系統功能擴充及維護案」資訊服務採購案",
+   "school": false,
+   "matched_keywords": [
+    "網站",
+    "系統功能",
+    "資訊服務"
+   ],
+   "status": "open",
+   "latest_type": "公開取得報價單或企劃書公告",
+   "stage": "tender",
+   "award_method": "參考最有利標精神",
+   "priority": true,
+   "priority_rank": 1,
+   "priority_bonus": 15,
+   "priority_labels": [
+    "公開取得+15"
+   ],
+   "priority_tier": {
+    "name": "公開取得",
+    "rank": 1,
+    "bonus": 15,
+    "note": "未達公告金額（150 萬以下）的中小型標案，最符合團隊規模"
+   },
+   "lowest_bid": false,
+   "budget": 1430000,
+   "deadline": "2026-12-22",
+   "category": "勞務類842-軟體執行服務",
+   "method": "公開取得報價單或企劃書",
+   "procurement_type": "非屬財物之工程或勞務",
+   "publish_date": "2026-12-17",
+   "location": "新竹縣(非原住民地區)",
+   "award_vendor": null,
+   "award_amount": null,
+   "official_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzAzNTE",
+   "bid_bond": {
+    "required": false,
+    "text": "否"
+   },
+   "perf_bond": {
+    "required": false,
+    "text": "否"
+   },
+   "payment_notes": [],
+   "perf_period": "自116年1月1日起至116年12月31日止完成所有工作項目",
+   "contract_template": "是",
+   "no_bonds": true,
+   "first_seen": "2026-12-17T03:01:02.529417+08:00",
+   "notice_history": [
+    {
+     "date": "20261217",
+     "type": "公開取得報價單或企劃書公告"
+    }
+   ],
+   "evidence": {
+    "award_method": "招標資料:決標方式=參考最有利標精神",
+    "bid_bond": "領投開標:是否須繳納押標金=否",
+    "budget": "採購資料:預算金額=1,430,000元",
+    "category": "採購資料:標的分類=勞務類842-軟體執行服務",
+    "contract_template": "其他:本案採購契約是否採用主管機關訂定之範本=是",
+    "deadline": "領投開標:截止投標=115/12/22 17:00",
+    "method": "招標資料:招標方式=公開取得報價單或企劃書",
+    "perf_bond": "領投開標:是否須繳納履約保證金=否",
+    "perf_period": "其他:履約期限=自116年1月1日起至116年12月31日止完成所有工作項目",
+    "procurement_type": "採購資料:財物採購性質=非屬財物之工程或勞務",
+    "publish_date": "招標資料:公告日=115/12/17",
+    "remote_hint": "其他:履約地點=新竹縣(非原住民地區)"
+   }
+  },
+  {
+   "key": "3.79.76.4|L116003",
+   "doc_id_hint": "pcc-L116003",
+   "unit_id": "3.79.76.4",
+   "job_number": "L116003",
+   "unit_name": "臺北市職能發展學院",
+   "title": "116年新職業訓練管理資訊系統維護",
+   "school": true,
+   "matched_keywords": [
+    "系統維護",
+    "資訊系統"
+   ],
+   "status": "open",
+   "latest_type": "公開取得報價單或企劃書更正公告",
+   "stage": "tender",
+   "award_method": "參考最有利標精神",
+   "priority": true,
+   "priority_rank": 1,
+   "priority_bonus": 15,
+   "priority_labels": [
+    "公開取得+15"
+   ],
+   "priority_tier": {
+    "name": "公開取得",
+    "rank": 1,
+    "bonus": 15,
+    "note": "未達公告金額（150 萬以下）的中小型標案，最符合團隊規模"
+   },
+   "lowest_bid": false,
+   "budget": 352800,
+   "deadline": "2026-12-23",
+   "category": "勞務類842-軟體執行服務",
+   "method": "公開取得報價單或企劃書",
+   "procurement_type": "非屬財物之工程或勞務",
+   "publish_date": "2026-12-17",
+   "location": "臺北市(非原住民地區)",
+   "award_vendor": null,
+   "award_amount": null,
+   "official_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjgwODU",
+   "bid_bond": {
+    "required": false,
+    "text": "否"
+   },
+   "perf_bond": {
+    "required": false,
+    "text": "否"
+   },
+   "payment_notes": [
+    "如履約情形良好，機關得保留後續擴充至117年1月份之權利，後續擴充期間其條件係以原契約訂定條件及價金續約核算",
+    "(https://mydoc.gov.taipei/MYDOC) 5、本採購之得標廠商須依印花稅法規定於契據製作時繳納印花稅(總價金的千分之一)"
+   ],
+   "perf_period": "116年1月1日至116年12月31日止",
+   "contract_template": "否",
+   "no_bonds": true,
+   "first_seen": "2026-12-16T05:57:12.581994+08:00",
+   "notice_history": [
+    {
+     "date": "20261216",
+     "type": "公開取得報價單或企劃書公告"
+    },
+    {
+     "date": "20261217",
+     "type": "公開取得報價單或企劃書更正公告"
+    }
+   ],
+   "evidence": {
+    "award_method": "招標資料:決標方式=參考最有利標精神",
+    "bid_bond": "領投開標:是否須繳納押標金=否",
+    "budget": "採購資料:預算金額=352,800元",
+    "category": "採購資料:標的分類=勞務類842-軟體執行服務",
+    "contract_template": "其他:本案採購契約是否採用主管機關訂定之範本=否",
+    "deadline": "領投開標:截止投標=115/12/23 17:00",
+    "method": "招標資料:招標方式=公開取得報價單或企劃書",
+    "payment_notes": "其他:附加說明 等文字欄位",
+    "perf_bond": "領投開標:是否須繳納履約保證金=否",
+    "perf_period": "其他:履約期限=116年1月1日至116年12月31日止",
+    "procurement_type": "採購資料:財物採購性質=非屬財物之工程或勞務",
+    "publish_date": "招標資料:公告日=115/12/17",
+    "remote_hint": "其他:履約地點=臺北市(非原住民地區)"
+   }
+  },
+  {
+   "key": "3.13.31.82|CP-ERF-1151214",
+   "doc_id_hint": "pcc-CP-ERF-1151214",
+   "unit_id": "3.13.31.82",
+   "job_number": "CP-ERF-1151214",
+   "unit_name": "台灣電力股份有限公司第二核能發電廠",
+   "title": "核二廠ERF 網頁系統更新案",
+   "school": false,
+   "matched_keywords": [
+    "網頁"
+   ],
+   "status": "open",
+   "latest_type": "公開徵求廠商提供參考資料更正公告",
+   "stage": "rfi",
+   "award_method": null,
+   "priority": false,
+   "priority_rank": null,
+   "priority_bonus": 0,
+   "priority_labels": [],
+   "priority_tier": null,
+   "lowest_bid": false,
+   "budget": null,
+   "deadline": null,
+   "category": null,
+   "method": null,
+   "procurement_type": null,
+   "publish_date": null,
+   "location": null,
+   "award_vendor": null,
+   "award_amount": null,
+   "official_url": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261217&fn=PPW-2-70126220.xml",
+   "bid_bond": null,
+   "perf_bond": null,
+   "payment_notes": [],
+   "perf_period": null,
+   "contract_template": null,
+   "no_bonds": false,
+   "first_seen": "2026-12-15T13:25:15.043564+08:00",
+   "notice_history": [
+    {
+     "date": "20261215",
+     "type": "公開徵求廠商提供參考資料公告"
+    },
+    {
+     "date": "20261216",
+     "type": "公開徵求廠商提供參考資料更正公告"
+    },
+    {
+     "date": "20261217",
+     "type": "公開徵求廠商提供參考資料更正公告"
+    }
+   ],
+   "evidence": {}
+  },
+  {
+   "key": "3.92.41|TNNUA115018",
+   "doc_id_hint": "pcc-TNNUA115018",
+   "unit_id": "3.92.41",
+   "job_number": "TNNUA115018",
+   "unit_name": "國立臺南藝術大學",
+   "title": "116年度圖書館自動化系統維護案",
+   "school": true,
+   "matched_keywords": [
+    "系統維護"
+   ],
+   "status": "open",
+   "latest_type": "公開取得報價單或企劃書公告",
+   "stage": "tender",
+   "award_method": "最低標",
+   "priority": true,
+   "priority_rank": 1,
+   "priority_bonus": 25,
+   "priority_labels": [
+    "公開取得+15",
+    "最低標+10"
+   ],
+   "priority_tier": {
+    "name": "公開取得",
+    "rank": 1,
+    "bonus": 15,
+    "note": "未達公告金額（150 萬以下）的中小型標案，最符合團隊規模"
+   },
+   "lowest_bid": true,
+   "budget": 580000,
+   "deadline": "2026-12-22",
+   "category": "勞務類842-軟體執行服務",
+   "method": "公開取得報價單或企劃書",
+   "procurement_type": "非屬財物之工程或勞務",
+   "publish_date": "2026-12-17",
+   "location": "臺南市(非原住民地區)",
+   "award_vendor": null,
+   "award_amount": null,
+   "official_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0Mjk4ODY",
+   "bid_bond": {
+    "required": false,
+    "text": "否"
+   },
+   "perf_bond": {
+    "required": true,
+    "text": "是"
+   },
+   "payment_notes": [],
+   "perf_period": "自116年1月1日至116年12月31日之期間內履行採購標的之供應。",
+   "contract_template": "是",
+   "no_bonds": false,
+   "first_seen": "2026-12-10T07:34:34.167699+08:00",
+   "notice_history": [
+    {
+     "date": "20261210",
+     "type": "公開取得報價單或企劃書公告"
+    },
+    {
+     "date": "20261217",
+     "type": "無法決標公告"
+    },
+    {
+     "date": "20261217",
+     "type": "公開取得報價單或企劃書公告"
+    }
+   ],
+   "evidence": {
+    "award_method": "招標資料:決標方式=最低標",
+    "bid_bond": "領投開標:是否須繳納押標金=否",
+    "budget": "採購資料:預算金額=580,000元",
+    "category": "採購資料:標的分類=勞務類842-軟體執行服務",
+    "contract_template": "其他:本案採購契約是否採用主管機關訂定之範本=是",
+    "deadline": "領投開標:截止投標=115/12/22 17:00",
+    "method": "招標資料:招標方式=公開取得報價單或企劃書",
+    "perf_bond": "領投開標:是否須繳納履約保證金=是",
+    "perf_period": "其他:履約期限=自116年1月1日至116年12月31日之期間內履行採購標的之供應。",
+    "procurement_type": "採購資料:財物採購性質=非屬財物之工程或勞務",
+    "publish_date": "招標資料:公告日=115/12/17",
+    "remote_hint": "其他:履約地點=臺南市(非原住民地區)"
+   }
+  },
+  {
+   "key": "3.76.58.3.5|11508139",
+   "doc_id_hint": "pcc-11508139",
+   "unit_id": "3.76.58.3.5",
+   "job_number": "11508139",
+   "unit_name": "新竹市環境保護局",
+   "title": "薪資暨出納管理系統建置案",
+   "school": false,
+   "matched_keywords": [
+    "系統建置",
+    "管理系統"
+   ],
+   "status": "open",
+   "latest_type": "公開取得報價單或企劃書公告",
+   "stage": "tender",
+   "award_method": "參考最有利標精神",
+   "priority": true,
+   "priority_rank": 1,
+   "priority_bonus": 15,
+   "priority_labels": [
+    "公開取得+15"
+   ],
+   "priority_tier": {
+    "name": "公開取得",
+    "rank": 1,
+    "bonus": 15,
+    "note": "未達公告金額（150 萬以下）的中小型標案，最符合團隊規模"
+   },
+   "lowest_bid": false,
+   "budget": 1300000,
+   "deadline": "2026-12-23",
+   "category": "勞務類842-軟體執行服務",
+   "method": "公開取得報價單或企劃書",
+   "procurement_type": "非屬財物之工程或勞務",
+   "publish_date": "2026-12-18",
+   "location": "新竹市(非原住民地區)",
+   "award_vendor": null,
+   "award_amount": null,
+   "official_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzIyNzQ",
+   "bid_bond": {
+    "required": false,
+    "text": "否"
+   },
+   "perf_bond": {
+    "required": false,
+    "text": "否"
+   },
+   "payment_notes": [],
+   "perf_period": "自決標日起330個日曆天完成，詳契約第7條",
+   "contract_template": "是",
+   "no_bonds": true,
+   "first_seen": "2026-12-10T07:34:34.167699+08:00",
+   "notice_history": [
+    {
+     "date": "20261210",
+     "type": "公開取得報價單或企劃書公告"
+    },
+    {
+     "date": "20261211",
+     "type": "公開取得報價單或企劃書更正公告"
+    },
+    {
+     "date": "20261217",
+     "type": "無法決標公告"
+    },
+    {
+     "date": "20261218",
+     "type": "無法決標公告"
+    },
+    {
+     "date": "20261218",
+     "type": "公開取得報價單或企劃書公告"
+    }
+   ],
+   "evidence": {
+    "award_method": "招標資料:決標方式=參考最有利標精神",
+    "bid_bond": "領投開標:是否須繳納押標金=否",
+    "budget": "採購資料:預算金額=1,300,000元",
+    "category": "採購資料:標的分類=勞務類842-軟體執行服務",
+    "contract_template": "其他:本案採購契約是否採用主管機關訂定之範本=是",
+    "deadline": "領投開標:截止投標=115/12/23 17:00",
+    "method": "招標資料:招標方式=公開取得報價單或企劃書",
+    "perf_bond": "領投開標:是否須繳納履約保證金=否",
+    "perf_period": "其他:履約期限=自決標日起330個日曆天完成，詳契約第7條",
+    "procurement_type": "採購資料:財物採購性質=非屬財物之工程或勞務",
+    "publish_date": "招標資料:公告日=115/12/18",
+    "remote_hint": "其他:履約地點=新竹市(非原住民地區)"
+   }
+  },
+  {
+   "key": "3.79.75|116006",
+   "doc_id_hint": "pcc-116006",
+   "unit_id": "3.79.75",
+   "job_number": "116006",
+   "unit_name": "臺北市政府法務局",
+   "title": "116年度臺北市政府消費者保護業務資訊管理系統功能增修與維護委託資訊服務案",
+   "school": false,
+   "matched_keywords": [
+    "系統功能",
+    "管理系統",
+    "資訊服務"
+   ],
+   "status": "open",
+   "latest_type": "公開取得報價單或企劃書公告",
+   "stage": "tender",
+   "award_method": "參考最有利標精神",
+   "priority": true,
+   "priority_rank": 1,
+   "priority_bonus": 15,
+   "priority_labels": [
+    "公開取得+15"
+   ],
+   "priority_tier": {
+    "name": "公開取得",
+    "rank": 1,
+    "bonus": 15,
+    "note": "未達公告金額（150 萬以下）的中小型標案，最符合團隊規模"
+   },
+   "lowest_bid": false,
+   "budget": 425854,
+   "deadline": "2026-12-21",
+   "category": "勞務類842-軟體執行服務",
+   "method": "公開取得報價單或企劃書",
+   "procurement_type": "非屬財物之工程或勞務",
+   "publish_date": "2026-12-18",
+   "location": "臺北市(非原住民地區)",
+   "award_vendor": null,
+   "award_amount": null,
+   "official_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzE0ODM",
+   "bid_bond": {
+    "required": false,
+    "text": "否"
+   },
+   "perf_bond": {
+    "required": true,
+    "text": "是"
+   },
+   "payment_notes": [
+    "二、117年1月1日至117年3月31日延長系統維護期限部分後續擴充金額上限不得超過5萬6,463元，依116年1月至12月議定詳細價目表之每月維護費用，依原契約條件及價金給付，以換文方式辦理，不另行議價"
+   ],
+   "perf_period": "116/1/1~116/12/31(詳本案契約第七條履約期限)",
+   "contract_template": "是",
+   "no_bonds": false,
+   "first_seen": "2026-12-10T07:34:34.167699+08:00",
+   "notice_history": [
+    {
+     "date": "20261210",
+     "type": "公開取得報價單或企劃書公告"
+    },
+    {
+     "date": "20261215",
+     "type": "無法決標公告"
+    },
+    {
+     "date": "20261218",
+     "type": "公開取得報價單或企劃書公告"
+    }
+   ],
+   "evidence": {
+    "award_method": "招標資料:決標方式=參考最有利標精神",
+    "bid_bond": "領投開標:是否須繳納押標金=否",
+    "budget": "採購資料:預算金額=425,854元",
+    "category": "採購資料:標的分類=勞務類842-軟體執行服務",
+    "contract_template": "其他:本案採購契約是否採用主管機關訂定之範本=是",
+    "deadline": "領投開標:截止投標=115/12/21 17:00",
+    "method": "招標資料:招標方式=公開取得報價單或企劃書",
+    "payment_notes": "其他:附加說明 等文字欄位",
+    "perf_bond": "領投開標:是否須繳納履約保證金=是",
+    "perf_period": "其他:履約期限=116/1/1~116/12/31(詳本案契約第七條履約期限)",
+    "procurement_type": "採購資料:財物採購性質=非屬財物之工程或勞務",
+    "publish_date": "招標資料:公告日=115/12/18",
+    "remote_hint": "其他:履約地點=臺北市(非原住民地區)"
+   }
+  },
+  {
+   "key": "3.82.11.1|1151217B",
+   "doc_id_hint": "pcc-1151217B",
+   "unit_id": "3.82.11.1",
+   "job_number": "1151217B",
+   "unit_name": "新北市政府採購處",
+   "title": "新北市性騷擾防治管理系統開發案",
+   "school": false,
+   "matched_keywords": [
+    "系統開發",
+    "管理系統"
+   ],
+   "status": "open",
+   "latest_type": "經公開評選或公開徵求之限制性招標更正公告",
+   "stage": "tender",
+   "award_method": "準用最有利標",
+   "priority": true,
+   "priority_rank": 2,
+   "priority_bonus": 10,
+   "priority_labels": [
+    "公開評選+10"
+   ],
+   "priority_tier": {
+    "name": "公開評選",
+    "rank": 2,
+    "bonus": 10,
+    "note": "評選制，不以最低價決標"
+   },
+   "lowest_bid": false,
+   "budget": 1510000,
+   "deadline": "2026-12-22",
+   "category": "勞務類842-軟體執行服務",
+   "method": "經公開評選或公開徵求之限制性招標",
+   "procurement_type": "非屬財物之工程或勞務",
+   "publish_date": "2026-12-17",
+   "location": "新北市(非原住民地區)",
+   "award_vendor": null,
+   "award_amount": null,
+   "official_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MTMwMDA",
+   "bid_bond": {
+    "required": false,
+    "text": "否"
+   },
+   "perf_bond": {
+    "required": false,
+    "text": "否"
+   },
+   "payment_notes": [],
+   "perf_period": "自決標日之翌日起至116年4月30日之期間內履行採購標的之供應，餘詳如本採購案契約書（樣稿）第7條及需求說明書。",
+   "contract_template": "是",
+   "no_bonds": true,
+   "first_seen": "2026-12-08T06:00:12.937817+08:00",
+   "notice_history": [
+    {
+     "date": "20261208",
+     "type": "經公開評選或公開徵求之限制性招標公告"
+    },
+    {
+     "date": "20261217",
+     "type": "經公開評選或公開徵求之限制性招標更正公告"
+    }
+   ],
+   "evidence": {
+    "award_method": "招標資料:決標方式=準用最有利標",
+    "bid_bond": "領投開標:是否須繳納押標金=否",
+    "budget": "採購資料:預算金額=1,510,000元",
+    "category": "採購資料:標的分類=勞務類842-軟體執行服務",
+    "contract_template": "其他:本案採購契約是否採用主管機關訂定之範本=是",
+    "deadline": "領投開標:截止投標=115/12/22 14:30",
+    "method": "招標資料:招標方式=經公開評選或公開徵求之限制性招標",
+    "perf_bond": "領投開標:是否須繳納履約保證金=否",
+    "perf_period": "其他:履約期限=自決標日之翌日起至116年4月30日之期間內履行採購標的之供應，餘詳如本採購案契約書（樣稿）第7條及需求說明書。",
+    "procurement_type": "採購資料:財物採購性質=非屬財物之工程或勞務",
+    "publish_date": "招標資料:公告日=115/12/17",
+    "remote_hint": "其他:履約地點=新北市(非原住民地區)"
+   }
+  },
+  {
+   "key": "A.7.8.4|115BE1231",
+   "doc_id_hint": "pcc-115BE1231",
+   "unit_id": "A.7.8.4",
+   "job_number": "115BE1231",
+   "unit_name": "財政部關務署高雄關",
+   "title": "高雄關資訊安全管理系統暨個人資料保護委外維護服務案",
+   "school": false,
+   "matched_keywords": [
+    "管理系統"
+   ],
+   "status": "open",
+   "latest_type": "公開招標公告",
+   "stage": "tender",
+   "award_method": "最低標",
+   "priority": true,
+   "priority_rank": 3,
+   "priority_bonus": 10,
+   "priority_labels": [
+    "最低標+10"
+   ],
+   "priority_tier": null,
+   "lowest_bid": true,
+   "budget": 1920000,
+   "deadline": "2026-12-22",
+   "category": "勞務類849-其他電腦服務",
+   "method": "公開招標",
+   "procurement_type": "非屬財物之工程或勞務",
+   "publish_date": "2026-12-18",
+   "location": "高雄市(非原住民地區)",
+   "award_vendor": null,
+   "award_amount": null,
+   "official_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MzE3MTE",
+   "bid_bond": {
+    "amount": 96000,
+    "amount_text": "96000",
+    "required": true,
+    "text": "是，且提供廠商線上繳納押標金"
+   },
+   "perf_bond": {
+    "required": true,
+    "text": "是"
+   },
+   "payment_notes": [],
+   "perf_period": "自116年1月1日起至118年12月31日止。（如決標日逾116年1月1日，則履約開始日為決標日之翌日起）",
+   "contract_template": "是",
+   "no_bonds": false,
+   "first_seen": "2026-12-04T11:25:30.942589+08:00",
+   "notice_history": [
+    {
+     "date": "20261204",
+     "type": "公開招標公告"
+    },
+    {
+     "date": "20261217",
+     "type": "無法決標公告"
+    },
+    {
+     "date": "20261218",
+     "type": "公開招標公告"
+    }
+   ],
+   "evidence": {
+    "award_method": "招標資料:決標方式=最低標",
+    "bid_bond": "領投開標:是否須繳納押標金=是，且提供廠商線上繳納押標金；領投開標:是否須繳納押標金:押標金額度=96000",
+    "budget": "採購資料:預算金額=1,920,000元",
+    "category": "採購資料:標的分類=勞務類849-其他電腦服務",
+    "contract_template": "其他:本案採購契約是否採用主管機關訂定之範本=是",
+    "deadline": "領投開標:截止投標=115/12/22 17:00",
+    "method": "招標資料:招標方式=公開招標",
+    "perf_bond": "領投開標:是否須繳納履約保證金=是",
+    "perf_period": "其他:履約期限=自116年1月1日起至118年12月31日止。（如決標日逾116年1月1日，則履約開始日為決標日之翌日起）",
+    "procurement_type": "採購資料:財物採購性質=非屬財物之工程或勞務",
+    "publish_date": "招標資料:公告日=115/12/18",
+    "remote_hint": "其他:履約地點=高雄市(非原住民地區)"
+   }
+  },
+  {
+   "key": "3.10.90.35DD|0261",
+   "doc_id_hint": "pcc-0261",
+   "unit_id": "3.10.90.35DD",
+   "job_number": "0261",
+   "unit_name": "私立中國醫藥大學",
+   "title": "LifeKidney 院內腎臟病代理式AI 臨床路徑、治理架構與技術設計服務",
+   "school": true,
+   "matched_keywords": [
+    "AI"
+   ],
+   "status": "open",
+   "latest_type": "公開招標公告",
+   "stage": "tender",
+   "award_method": "最低標",
+   "priority": true,
+   "priority_rank": 3,
+   "priority_bonus": 10,
+   "priority_labels": [
+    "最低標+10"
+   ],
+   "priority_tier": null,
+   "lowest_bid": true,
+   "budget": 2080000,
+   "deadline": "2026-12-24",
+   "category": "勞務類85-研發服務",
+   "method": "公開招標",
+   "procurement_type": "非屬財物之工程或勞務",
+   "publish_date": "2026-12-17",
+   "location": "臺中市(非原住民地區)",
+   "award_vendor": null,
+   "award_amount": null,
+   "official_url": "https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0MjczMTk",
+   "bid_bond": {
+    "required": false,
+    "text": "否"
+   },
+   "perf_bond": {
+    "required": false,
+    "text": "否"
+   },
+   "payment_notes": [],
+   "perf_period": "廠商應於116年4月15日前完成履行採購標的之供應。",
+   "contract_template": "是",
+   "no_bonds": true,
+   "first_seen": "2026-11-17T18:56:46.487519+08:00",
+   "notice_history": [
+    {
+     "date": "20261117",
+     "type": "公開招標公告"
+    },
+    {
+     "date": "20261202",
+     "type": "無法決標公告"
+    },
+    {
+     "date": "20261203",
+     "type": "公開招標公告"
+    },
+    {
+     "date": "20261214",
+     "type": "無法決標公告"
+    },
+    {
+     "date": "20261217",
+     "type": "公開招標公告"
+    }
+   ],
+   "evidence": {
+    "award_method": "招標資料:決標方式=最低標",
+    "bid_bond": "領投開標:是否須繳納押標金=否",
+    "budget": "採購資料:預算金額=2,080,000元",
+    "category": "採購資料:標的分類=勞務類85-研發服務",
+    "contract_template": "其他:本案採購契約是否採用主管機關訂定之範本=是",
+    "deadline": "領投開標:截止投標=115/12/24 17:00",
+    "method": "招標資料:招標方式=公開招標",
+    "perf_bond": "領投開標:是否須繳納履約保證金=否",
+    "perf_period": "其他:履約期限=廠商應於116年4月15日前完成履行採購標的之供應。",
+    "procurement_type": "採購資料:財物採購性質=非屬財物之工程或勞務",
+    "publish_date": "招標資料:公告日=115/12/17",
+    "remote_hint": "其他:履約地點=臺中市(非原住民地區)"
+   }
+  }
+ ],
+ "open_total": 241
+}
