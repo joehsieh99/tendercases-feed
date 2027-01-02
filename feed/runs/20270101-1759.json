@@ -1,0 +1,39 @@
+{
+ "mode": "daily",
+ "window": {
+  "from": "2026-12-26",
+  "to": "2027-01-01"
+ },
+ "started": "2027-01-01T17:58:56.768195+08:00",
+ "finished": "2027-01-01T17:59:05.349578+08:00",
+ "health": {
+  "status": "degraded",
+  "consecutive_degraded": 1,
+  "latest_data_time": "2026-12-31T00:00:00+08:00",
+  "issues": [
+   {
+    "level": "degraded",
+    "code": "data_stale",
+    "msg": "資料最新時間 2026-12-31T00:00:00+08:00，距今 42 小時（容許 36）"
+   }
+  ],
+  "day_counts": {
+   "2026-12-26": 0,
+   "2026-12-27": 0,
+   "2026-12-28": 2865,
+   "2026-12-29": 2951,
+   "2026-12-30": 3977,
+   "2026-12-31": 4006,
+   "2027-01-01": 0
+  }
+ },
+ "stats": {
+  "fetched_notices": 13799,
+  "new_candidates": 0,
+  "new_notices": 0,
+  "details_fetched": 0,
+  "detail_errors": 0,
+  "events": 0,
+  "api_calls": 8
+ }
+}
